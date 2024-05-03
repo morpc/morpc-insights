@@ -1,0 +1,12 @@
+name: census_pep_geos
+title: Factors of County Population Change, 2023, with geographies
+description: Factors of population change for counties in the MORPC 15-County region
+  including births, deaths, natural change, and migration
+  (domestic and international) as of July 1, 2023 and the year prior.
+path: censusPEPGeos.gdb.zip
+scheme: file
+format: zip
+mediatype: zip
+hash: a12804a6b6f03caac3c910331a7d9fb7
+bytes: 114058
+schema: censusPEPGeos.schema.yaml

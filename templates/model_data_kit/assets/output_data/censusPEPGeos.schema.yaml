@@ -1,0 +1,74 @@
+fields:
+  - name: OBJECTID
+    type: integer
+    description: Unique record identifier used by ArcGIS
+  - name: Shape
+    type: string
+      format: binary
+    description: Unique identifier for county
+  - name: GEOID
+    type: string
+    description: Unique identifier for county
+  - name: County
+    type: string
+    description: Name of county
+  - name: POPESTIMATE
+    type: integer
+    description: Estimated population as of July 1 of the indicated year
+  - name: GQESTIMATES
+    type: integer
+    description: Estimated group quarters population as of July 1 of the indicated year
+  - name: BIRTHS
+    type: integer
+    description: Estimated births for prior year except 2020 which is estimated births between 4/1/2020 and 7/1/2020
+  - name: DEATHS
+    type: integer
+    description: Estimated deaths for prior year except 2020 which is estimated deaths between 4/1/2020 and 7/1/2020
+  - name: NATURALCHG
+    type: integer
+    description: Estimated natural change (i.e. births minus deaths) for prior year except 2020 which is estimated natural change between 4/1/2020 and 7/1/2020    
+  - name: NETMIG
+    type: integer
+    description: Estimated net migration for prior year except 2020 which is estimated net migration between 4/1/2020 and 7/1/2020
+  - name: DOMESTICMIG
+    type: integer
+    description: Estimated domestic migration for prior year except 2020 which is estimated domestic migration between 4/1/2020 and 7/1/2020
+  - name: INTERNATIONALMIG
+    type: integer
+    description: Estimated international migration for prior year except 2020 which is estimated interational migration between 4/1/2020 and 7/1/2020
+  - name: NPOPCHG
+    type: integer
+    description: Estimated total population change for prior year except 2020 which is estimated population change between 4/1/2020 and 7/1/2020
+  - name: RESIDUAL
+    type: integer
+    description: Residual for prior year except 2020 which is residual between 4/1/2020 and 7/1/2020.  Residual is the change in population that cannot be attributed to any specific demographic component.
+  - name: RBIRTH
+    type: number
+    description: Estimated birth rate for prior year
+  - name: RDEATH
+    type: number
+    description: Estimated death rate for prior year    
+  - name: RNATURALCHG
+    type: number
+    description: Estimated rate of natural change (births minus deaths) for prior year
+  - name: RNETMIG
+    type: number
+    description: Estimated rate of net migration for prior year
+  - name: RDOMESTICMIG
+    type: number
+    description: Estimated rate of domestic migration for prior year    
+  - name: RINTERNATIONALMIG
+    type: number
+    description: Estimated rate of international migration for prior year    
+  - name: Shape_Length
+    type: number
+    description: Length of polygon boundary  
+  - name: Shape_Area
+    type: number
+    description: Area of polygon
+missingValues:
+  - ''
+primaryKey:
+  - 'GEOID'
+  - 'Year'
+

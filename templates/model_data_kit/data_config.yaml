@@ -1,0 +1,153 @@
+# Identifies the file as a data kit configuration and should be set to “data” for a data kit config file.  Typically, this should not be changed.
+config_type: data
+
+# Unique identifier that describes the version of the data_config.yaml schema. Typically, this should not be changed.
+config_version: 1
+
+# Human readable title that succinctly describes the data kit contents
+title: County Components of Population Change (demonstration only)
+
+# Current version identifier for the data kit. Should be a machine-readable value in one of the following forms:
+# ISO 8601 compliant date: 2024-04-29
+# Integer: 1
+# Major/minor: 1.2
+version: 2024-04-30
+
+# A brief, human-readable description of the purpose and contents of the data kit.
+description: This model data kit is intended to provide a practical example of the structure of a data kit and a template for making other data kits.  The data contained herein should not be used for other purposes.  The kit includes all resources necessary to produce two standardized datasets (long tabular form and wide spatial form) and example visualizations from a single vintage of the Census PEP county components of population change.
+
+# Contact information for the provider of the data kit
+provider:
+  organization_name: Mid-Ohio Regional Planning Commission
+  organization_url: https://morpc.org
+  contact_name: Adam Porr
+  contact_email: aporr@morpc.org
+
+# A listing of the outputs produced by the data kit with key metadata
+outputs:
+    ### The properties below represent a list of two outputs.  Each element in the list is comprised of several properties.  
+    ### A hyphen before a property name indicates that a new list element is starting. 
+    
+    ### The following properties are required:
+    # Path to Frictionless Resource descriptor file
+  - resource_file_path: ./assets/output_data/censusPEPLong.resource.yaml
+    # Short, descriptive title for the dataset
+    title: Factors of County Population Change, 2020-2023 (long form)
+    # Short description of the item that provides people information they can scan at a glance. 2,048 characters max.
+    summary: Factors of population change for counties in the MORPC 15-County region and the region overall, including births, deaths, natural change, and migration (domestic and international) for period spanning April 1, 2020 to June 30, 2023.
+    # ISO8601-compliant string representing the date or datetime that best describes the facts included in the dataset
+    reference_date: 2023-07-01
+    # ISO8601-compliant string representing the date or datetime that best describes when the dataset was produced. 
+    # This should reflect the vintage of the output data, not the input data
+    vintage_date: 2024-05-01
+    ### The following properties are optional, but strongly recommended
+    # A more in-depth description of the data than is provided by the summary
+    description: Each year the U.S. Census Bureau Population Estimates Program produces point estimates of county populations as of July 1 and estimates of the factors of change for the prior year.  Factors of population change include births, deaths, and net migration.  Also included in the data are natural change (i.e. births minus deaths) and estimates of domestic net migration and international net migration.  The estimates are produced by using the last decennial census count as a baseline and factoring in estimates of the incremental change.  The dataset produced each year is known as a "vintage" and includes updated estimates for all years since the last decennial census.  This data is derived from 2023 vintage data and has been formatted in long form to allow for filtering in the MORPC Insights platform.
+    # The terms_of_use property includes information about how the item can be used and by whom.
+    terms_of_use: This work is in the public domain
+    # The tags property contains a comma-separated list of keywords that can be use to search for datasets or filter them.
+    tags: population, births, deaths, natural change, vital statistics, migration
+    # The credits property can be used to provide attribution to the parties responsible for the data or for upstream data from which this data was derived.
+    credits: Data from U.S. Census Population Estimates Program, processed by Mid-Ohio Regional Planning Commission
+    # A string describing how frequently the data will be updated, e.g. "Annually", "Monthly", "Every four years" 
+    update_frequency: Annually (spring)
+    ### The following properties are optional. They will not be used directly by Insights platform phase 1, but may be used in later incarnations or for administrative purposes
+    # For data with geographic context, the geographic bounding box that contains the features reflected by the records. Specify the box in the following form, where the limits are decimal latitude and longitude:
+    # [[west_limit,south_limit],[east_limit,north_limit]]
+    geo_bounding_box: [[-84.046,39.173],[-81.955,40.773]]
+    # For data with geographic context, the string that best describes the region covered by the data, e.g. "City of Columbus", "Franklin County", "MORPC 15-County Region"
+    geo_coverage: MORPC 15-County Region
+    # For data with geographic context, the geographic unit or summary level that each record represents, e.g. "Location", "Census tract", "Municipality", "County"
+    geo_unit: County
+    # For data with temporal context, the earliest and latest times included in the set.  Specify in the following form, where the start and end are ISO8601-compliant date or datetime strings
+    # [start,end]
+    time_bounds: [2020-04-01,2023-07-01]
+    # For data with temporal context, the temporal unit or period that each record represents, e.g. "Point","Monthly period","1-year period","5-year period" 
+    time_unit: Point (population estimates) or 1-year period (components of change)
+    
+    ### The following are entries for a second output.  Note the hypen preceeding the first property, 
+    ### which indicates that the following properties form another item in a list.
+  - resource_file_path: ./assets/output_data/censusPEPGeos/censusPEPGeos.resource.yaml
+    title: Factors of County Population Change, 2023, with geographies (wide form)
+    summary: Spatial dataset containing factors of population change for counties in the MORPC 15-County region and the region overall, including births, deaths, natural change, and migration (domestic and international) for period spanning July 1, 2022 to June 30, 2023.
+    reference_date: 2023-07-01
+    vintage_date: 2024-05-01
+    description: Each year the U.S. Census Bureau Population Estimates Program produces point estimates of county populations as of July 1 and estimates of the factors of change for the prior year.  Factors of population change include births, deaths, and net migration.  Also included in the data are natural change (i.e. births minus deaths) and estimates of domestic net migration and international net migration.  The estimates are produced by using the last decennial census count as a baseline and factoring in estimates of the incremental change.  The dataset produced each year is known as a "vintage" and includes updated estimates for all years since the last decennial census.  This data is derived from 2023 vintage data.  It has been formatted in wide form and joined to county geographies to allow for convenient processing in GIS software.
+    terms_of_use: This work is in the public domain
+    tags: population, births, deaths, natural change, vital statistics, migration
+    credits: Data from U.S. Census Population Estimates Program, processed by Mid-Ohio Regional Planning Commission
+    update_frequency: Annually (spring)
+    geo_bounding_box: [[-84.046,39.173],[-81.955,40.773]]
+    geo_coverage: MORPC 15-County Region
+    geo_unit: County
+    time_unit: Point (population estimates) or 1-year period (components of change)
+
+# A listing of the processes required to transform the inputs to outputs with key metadata
+processes:
+    ### The properties below represent a list of several proceses.  Each element in the list is comprised of several properties.  
+    ### A hyphen before a property name indicates that a new list element is starting. 
+
+    ### The following properties are required:
+    # Path to the process description. This can be a relative file system path or it can be a URL to a remote resource. For filesystem paths, use UNIX-style paths.
+  - process_description_path: ./assets/01-standardize_censuspep_data.ipynb
+    ### The following properties are optional, but strongly recommended   
+    # Type of process: "manual", "automatic", or "hybrid"
+    process_type: automatic
+    # For automatic or hybrid processes, process_environment refer to software used to carry out the process. Not required for manual processes. 
+    # Valid options are:"python","jupyter","r","rmarkdown"
+    process_environment: jupyter
+
+    ### Second process starts here
+  - process_description_path: ./assets/02-Prepare spatial dataset for Census PEP County Components of Change.docx
+    process_type: manual
+    #process_environment:            # Not required for manual process
+
+# A listing of the inputs with key metadata
+inputs:
+    ### The properties below represent a list of several inputs.  Each element in the list is comprised of several properties.
+    ### The second item in the list is commented out because the data was not included due to its size.
+    ### A hyphen before a property name indicates that a new list element is starting. 
+
+    ### The following properties are required:
+    # Path to the dataset. This can be a relative file system path or it can be a URL to a remote resource. For filesystem paths, use UNIX-style paths.
+  - data_path: ./assets/input_data/co-est2023-alldata.csv
+    ### The following properties are optional, but strongly recommended
+    # Short, descriptive title for the dataset
+    title: Census PEP components of county population change, 2023 vintage
+    # Short description of the item that provides people information they can scan at a glance. 2,048 characters max.
+    summary: County components of population change for all U.S. counties for the years 2020 to 2023, including births, deaths, natural change, and migration (domestic and international). This vintage was produced in 2023 from 2020 decennial census counts and estimates of incremental change.
+    # Details about the source of the data
+    source:
+      # Contact information for the entity that provided the data
+      source_provider:
+        organization_name: U.S. Census Bureau
+        organization_url: https://www.census.gov/
+        contact_name: Not applicable
+        contact_email: Not applicable
+      # If the data (or perhaps a superset) is available publicly, this is the URL where it can be found
+      source_url: https://www2.census.gov/programs-surveys/popest/datasets/2020-2023/counties/totals/co-est2023-alldata.csv
+      # If the metadata is available publicly, this is the URL where it can be found
+      source_metadata_url: https://www2.census.gov/programs-surveys/popest/technical-documentation/file-layouts/2020-2023/CO-EST2023-ALLDATA.pdf
+      # If any documentation for the data is available publicly, this URL is the best starting point
+      source_doc_url: https://www.census.gov/programs-surveys/popest.html
+    #  Path to Frictionless Resource descriptor file
+    resource_file_path: ./assets/input_data/co-est2023-alldata.resource.yaml
+    ### All of the properties described above for output datasets may also be used for inputs, however all are optional.
+
+    ### Second input starts here
+#  - data_path: ./assets/input_data/tl_2022_us_county.zip
+#    title: TIGER/Line Shapefiles for U.S. Counties, 2022 vintage
+#    summary: Census boundaries for all U.S. counties for the years 2022.
+#    source:
+#      source_provider:
+#        organization_name: U.S. Census Bureau
+#        organization_url: https://www.census.gov/
+#        contact_name: Not applicable
+#        contact_email: Not applicable
+#      source_url: https://www2.census.gov/geo/tiger/TIGER2022/COUNTY/tl_2022_us_county.zip
+#      source_metadata_url: https://www.census.gov/programs-surveys/geography/technical-documentation/complete-technical-documentation/tiger-geo-line.html
+#      source_doc_url: https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2022.html
+
+# Workflows may be defined using Common Workflow Language to allow for fully-automated execution of the processes
+# defined in the data kit.  This feature is not yet implemented.
+#workflows
