@@ -1,0 +1,77 @@
+fields:
+  - name: Tile ID
+    type: string
+    description: Unique identifier for a single tile
+    format: default
+    constraints:
+        pattern: '[0-9]+'
+  - name: Tileset ID
+    type: string
+    description: Identifier for all tiles associated with a single data product
+    format: default
+    constraints:
+        pattern: '[0-9]+'
+  - name: Geography type
+    type: string
+    description: A label that describes the geographic scale of the data shown on the tile and allows for filtering of the tiles by geographic scale
+    format: default
+    constraints:
+        enum:
+            - Region
+            - County
+            - Community
+  - name: Geography name
+    type: string
+    description: A label that describes the specific geographic area that the data on the tile represents and allows for filtering of the tiles by specific geography.  Name is unique for a given geography  type but is not unique globally.
+    format: default
+  - name: Category
+    type: string
+    description: A label that describes the subject area of the data shown on the tile and allows for filtering of the tiles by subject area
+    format: default
+    constraints:
+        enum:
+            - Demographics
+            - Housing
+            - Transportation
+            - Workforce
+  - name: Headline
+    type: string
+    description: A headline which provides a key insight about the data shown on the tile
+    format: default
+  - name: Commentary
+    type: string
+    description: Further elaboration on the insight described in the headline
+    format: default
+  - name: Thumbnail URL
+    type: string
+    description: Link to the thumbnail image that is shown on the tile
+    format: uri
+  - name: Contributor
+    type: string
+    description: Person or organization who contributed the associated data product (not necessarily the headline/commentary)
+    format: default
+  - name: Vintage
+    type: string
+    description: A description of the time period when the data on the tile was produced.
+    format: default
+  - name: Update interval
+    type: string
+    description: A description of the length of the time period between updates of the data.
+    format: default
+  - name: Share URL
+    type: string
+    description: Link to a view of the Insights platform that is filtered to show only this tile.
+    format: uri
+  - name: Data product URL
+    type: string
+    description: Link to the data product from which the tile content was extracted
+    format: uri
+  - name: More information URL
+    type: string
+    description: Link to a resource containing more information about the data product, typically including raw data, metadata, documenation, additional insights, and links to related resources.
+    format: uri
+missingValues:
+  - ''
+primaryKey:
+  - Tile ID
+  

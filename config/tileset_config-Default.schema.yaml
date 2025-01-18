@@ -1,0 +1,39 @@
+fields:
+  - name: Tileset ID
+    type: string
+    description: Identifier for all tiles associated with a single data product
+    format: default
+  - name: Description (reference)
+    type: string
+    description: Description to help the reader identify what content the tileset represents.  Not definitive. For internal use only.
+    format: default
+  - name: Tileset metadata URL
+    type: string
+    description: Link to a CSV file containing the metadata for the tiles in this tileset. The schema is the same as for the MORPC Insights Catalog (see ../catalog/morpc_insights_catalog.schema.yaml) 
+    format: uri
+  - name: Category
+    type: string
+    description: A label that describes the subject area of the data represented by the tileset.
+    format: default
+    constraints:
+        enum:
+            - Demographics
+            - Housing
+            - Transportation
+            - Workforce
+  - name: Publish
+    type: boolean
+    description: Set to TRUE when the entire tileset should be published to the Insights platform. Set to FALSE otherwise.  Can be overridden for specific geographies.  See the "Overridden" tab and ./tileset_config-Overridden.schema.yaml.
+    trueValues: ["TRUE","true","True"]
+    falseValues: ["FALSE","false","False"]
+  - name: Priority
+    type: integer
+    description: The absolute priority of tiles belonging to this tileset, regardless of geography. May be any integer value between 0 and 100 with 100 representing the highest priority. The tiles associated with each geography will be sorted by priority in descending order prior to publishing, resulting in tiles with higher priority being displayed before tiles with lower priority. The priority for a specific geography may be overridden.  See the "Overridden" tab and ./tileset_config-Overridden.schema.yaml. 
+    constraints:
+        minimum: 0
+        maximum: 100
+missingValues:
+  - ''
+primaryKey:
+  - Tileset ID
+  

@@ -1,0 +1,10 @@
+name: insights_tileset_config
+title: MORPC Insights Tileset Configuration
+description: This spreadsheet is used to inventory the content that is available for publishing on the MORPC Insights platform and to control what is published and how the content is prioritized.
+profile: tabular-data-resource
+path: tileset_config.xlsx
+format: xlsx
+mediatype: application/vnd.ms-excel
+hash: 
+bytes: 
+schema: tileset_config.schema.yaml

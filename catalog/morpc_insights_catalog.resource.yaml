@@ -1,0 +1,10 @@
+name: morpc_insights_catalog
+title: MORPC Insights Catalog
+description: A spreadsheet that identifies the content curated in the MORPC Insights platform and provides headlines, commentary, and links to external content for each item in tabular form.
+profile: tabular-data-resource
+path: morpc_insights_catalog.xlsx
+format: xlsx
+mediatype: application/vnd.ms-excel
+hash: 
+bytes: 
+schema: morpc_insights_catalog.schema.yaml

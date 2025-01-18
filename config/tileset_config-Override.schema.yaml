@@ -1,0 +1,40 @@
+fields:
+  - name: Tileset ID
+    type: string
+    description: Identifier for all tiles associated with a single data product.
+    format: default
+  - name: Description (reference)
+    type: string
+    description: Description to help the reader identify what content the tileset represents.  Not definitive. For internal use only. Value on this sheet is obtained by VLOOKUP from "Default" sheet.  See ./tileset_config-Default.schema.yaml
+    format: default
+  - name: Geography type
+    type: string
+    description: A label that describes the geographic scale of the data represented by a tile. Used in conjunction with tileset ID and geography name to identify a specific tile in the tileset for which the tileset configuration must be overridden.
+    format: default
+    constraints:
+        enum:
+            - Region
+            - County
+            - Community
+  - name: Geography name
+    type: string
+    description: A label that describes the specific geographic area that the data on the tile represents.  Used in conjunction with tileset ID and geography type to identify a specific tile in the tileset for which the tileset configuration must be overridden.
+    format: default
+  - name: Publish override
+    type: boolean
+    description: Set to TRUE when a specific tile should be published regardless of the "Publish" value for the entire tileset.  Set to FALSE otherwise.  For tileset-level configuration, see "Default" tab and ./tileset_config-Default.schema.yaml.
+    trueValues: ["TRUE","true","True"]
+    falseValues: ["FALSE","false","False"]
+  - name: Priority override
+    type: integer
+    description: The absolute priority for a particular tile regardless of the "Priority" value for the entire tileset. May be any integer value between 0 and 100 with 100 representing the highest priority. For tileset-level configuration, see "Default" tab and ./tileset_config-Default.schema.yaml. 
+    constraints:
+        minimum: 0
+        maximum: 100
+missingValues:
+  - ''
+primaryKey:
+  - Tileset ID
+  - Geography type
+  - Geography name
+  
