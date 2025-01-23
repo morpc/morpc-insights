@@ -1,0 +1,33 @@
+fields:
+  - name: TileID
+    type: string
+    description: Unique identifier for a single tile
+    format: default
+    constraints:
+        pattern: '[0-9]+'
+  - name: TilesetID
+    type: string
+    description: Identifier for all tiles associated with a single data product
+    format: default
+    constraints:
+        pattern: '[0-9]+'
+  - name: GeographyType
+    type: string
+    description: A label that describes the geographic scale of the data represented by a tile. Used in conjunction with tileset ID and geography name to identify a specific tile in the tileset for which the tileset configuration must be overridden.
+    format: default
+    constraints:
+        enum:
+            - Region
+            - County
+            - Community
+  - name: GeographyName
+    type: string
+    description: A label that describes the specific geographic area that the data on the tile represents.  Used in conjunction with tileset ID and geography type to identify a specific tile in the tileset for which the tileset configuration must be overridden.
+    format: default
+missingValues:
+  - ''
+primaryKey:
+  - TilesetID
+  - GeographyType
+  - GeographyName
+  

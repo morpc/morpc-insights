@@ -1,13 +1,15 @@
 fields:
-  - name: Tileset ID
+  - name: TilesetID
     type: string
     description: Identifier for all tiles associated with a single data product
     format: default
-  - name: Description (reference)
+    constraints:
+        pattern: '[0-9]+'
+  - name: Memo
     type: string
-    description: Description to help the reader identify what content the tileset represents.  Not definitive. For internal use only.
+    description: Description to help the maintainer identify what content the tileset represents.  Not definitive. For use only in this spreadsheet.
     format: default
-  - name: Tileset metadata URL
+  - name: TilesetMetadataURL
     type: string
     description: Link to a CSV file containing the metadata for the tiles in this tileset. The schema is the same as for the MORPC Insights Catalog (see ../catalog/morpc_insights_catalog.schema.yaml) 
     format: uri
@@ -35,5 +37,5 @@ fields:
 missingValues:
   - ''
 primaryKey:
-  - Tileset ID
+  - TilesetID
   

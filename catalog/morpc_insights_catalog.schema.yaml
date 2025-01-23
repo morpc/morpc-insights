@@ -1,17 +1,17 @@
 fields:
-  - name: Tile ID
+  - name: TileID
     type: string
     description: Unique identifier for a single tile
     format: default
     constraints:
         pattern: '[0-9]+'
-  - name: Tileset ID
+  - name: TilesetID
     type: string
     description: Identifier for all tiles associated with a single data product
     format: default
     constraints:
         pattern: '[0-9]+'
-  - name: Geography type
+  - name: GeographyType
     type: string
     description: A label that describes the geographic scale of the data shown on the tile and allows for filtering of the tiles by geographic scale
     format: default
@@ -20,7 +20,7 @@ fields:
             - Region
             - County
             - Community
-  - name: Geography name
+  - name: GeographyName
     type: string
     description: A label that describes the specific geographic area that the data on the tile represents and allows for filtering of the tiles by specific geography.  Name is unique for a given geography  type but is not unique globally.
     format: default
@@ -42,7 +42,7 @@ fields:
     type: string
     description: Further elaboration on the insight described in the headline
     format: default
-  - name: Thumbnail URL
+  - name: ThumbnailURL
     type: string
     description: Link to the thumbnail image that is shown on the tile
     format: uri
@@ -54,24 +54,24 @@ fields:
     type: string
     description: A description of the time period when the data on the tile was produced.
     format: default
-  - name: Update interval
+  - name: UpdateInterval
     type: string
     description: A description of the length of the time period between updates of the data.
     format: default
-  - name: Share URL
+  - name: ShareURL
     type: string
     description: Link to a view of the Insights platform that is filtered to show only this tile.
     format: uri
-  - name: Data product URL
+  - name: DataProductURL
     type: string
     description: Link to the data product from which the tile content was extracted
     format: uri
-  - name: More information URL
+  - name: MoreInformationURL
     type: string
     description: Link to a resource containing more information about the data product, typically including raw data, metadata, documenation, additional insights, and links to related resources.
     format: uri
 missingValues:
   - ''
 primaryKey:
-  - Tile ID
+  - TileID
   

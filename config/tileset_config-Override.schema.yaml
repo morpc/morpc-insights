@@ -1,31 +1,39 @@
 fields:
-  - name: Tileset ID
+  - name: TileID
     type: string
-    description: Identifier for all tiles associated with a single data product.
+    description: Unique identifier for a single tile
     format: default
-  - name: Description (reference)
+    constraints:
+        pattern: '[0-9]+'
+  - name: TilesetID
     type: string
-    description: Description to help the reader identify what content the tileset represents.  Not definitive. For internal use only. Value on this sheet is obtained by VLOOKUP from "Default" sheet.  See ./tileset_config-Default.schema.yaml
+    description: AUTOLOOKUP. DO NOT EDIT.  Identifier for all tiles associated with a single data product
     format: default
-  - name: Geography type
+    constraints:
+        pattern: '[0-9]+'
+  - name: Memo
     type: string
-    description: A label that describes the geographic scale of the data represented by a tile. Used in conjunction with tileset ID and geography name to identify a specific tile in the tileset for which the tileset configuration must be overridden.
+    description: AUTOLOOKUP. DO NOT EDIT. Description to help the reader identify what content the tileset represents.  Not definitive. For internal use only. Value on this sheet is obtained by VLOOKUP from "Default" sheet.  See ./tileset_config-Default.schema.yaml
+    format: default
+  - name: GeographyType
+    type: string
+    description: AUTOLOOKUP. DO NOT EDIT.  A label that describes the geographic scale of the data represented by a tile. Used in conjunction with tileset ID and geography name to identify a specific tile in the tileset for which the tileset configuration must be overridden.
     format: default
     constraints:
         enum:
             - Region
             - County
             - Community
-  - name: Geography name
+  - name: GeographyName
     type: string
-    description: A label that describes the specific geographic area that the data on the tile represents.  Used in conjunction with tileset ID and geography type to identify a specific tile in the tileset for which the tileset configuration must be overridden.
+    description: AUTOLOOKUP. DO NOT EDIT. A label that describes the specific geographic area that the data on the tile represents.  Used in conjunction with tileset ID and geography type to identify a specific tile in the tileset for which the tileset configuration must be overridden.
     format: default
-  - name: Publish override
+  - name: PublishOverride
     type: boolean
     description: Set to TRUE when a specific tile should be published regardless of the "Publish" value for the entire tileset.  Set to FALSE otherwise.  For tileset-level configuration, see "Default" tab and ./tileset_config-Default.schema.yaml.
     trueValues: ["TRUE","true","True"]
     falseValues: ["FALSE","false","False"]
-  - name: Priority override
+  - name: PriorityOverride
     type: integer
     description: The absolute priority for a particular tile regardless of the "Priority" value for the entire tileset. May be any integer value between 0 and 100 with 100 representing the highest priority. For tileset-level configuration, see "Default" tab and ./tileset_config-Default.schema.yaml. 
     constraints:
@@ -34,7 +42,5 @@ fields:
 missingValues:
   - ''
 primaryKey:
-  - Tileset ID
-  - Geography type
-  - Geography name
+  - TileID
   
