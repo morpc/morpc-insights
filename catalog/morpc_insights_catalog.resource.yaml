@@ -5,6 +5,6 @@ profile: tabular-data-resource
 path: morpc_insights_catalog.xlsx
 format: xlsx
 mediatype: application/vnd.ms-excel
-hash: 
-bytes: 
+hash: 3bf87b5efbd52548148b57d81ddc740f
+bytes: 92679
 schema: morpc_insights_catalog.schema.yaml
