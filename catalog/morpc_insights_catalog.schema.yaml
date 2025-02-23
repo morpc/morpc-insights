@@ -1,16 +1,12 @@
 fields:
   - name: TileID
-    type: string
+    type: integer
     description: Unique identifier for a single tile
     format: default
-    constraints:
-        pattern: '[0-9]+'
   - name: TilesetID
-    type: string
+    type: integer
     description: Identifier for all tiles associated with a single data product
     format: default
-    constraints:
-        pattern: '[0-9]+'
   - name: GeographyType
     type: string
     description: A label that describes the geographic scale of the data shown on the tile and allows for filtering of the tiles by geographic scale
@@ -32,6 +28,7 @@ fields:
         enum:
             - Demographics
             - Housing
+            - Sustainability
             - Transportation
             - Workforce
   - name: Headline
