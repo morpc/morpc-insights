@@ -1,13 +1,20 @@
 fields:
   - name: TileID
-    type: integer
+    type: string
     description: Unique identifier for a single tile
     format: default
   - name: TilesetID
-    type: integer
+    type: string
     description: Identifier for all tiles associated with a single data product
     format: default
-  - name: GeographyType
+  - name: Priority
+    type: integer
+    description: An integer reflecting the absolute priority of the tileset on a scale of 0 (least priority) to 100 (greatest priority).  Used to order the tiles in the platform. It is acceptable for multiple tilesets to have the same priority. In that case, the order of the tiles in the catalog will determine their order in the platform.
+    format: default
+    constraints:
+        minimum: 0
+        maximum: 100
+  - name: GeoType
     type: string
     description: A label that describes the geographic scale of the data shown on the tile and allows for filtering of the tiles by geographic scale
     format: default
@@ -16,7 +23,7 @@ fields:
             - Region
             - County
             - Community
-  - name: GeographyName
+  - name: GeoName
     type: string
     description: A label that describes the specific geographic area that the data on the tile represents and allows for filtering of the tiles by specific geography.  Name is unique for a given geography  type but is not unique globally.
     format: default
@@ -63,9 +70,13 @@ fields:
     type: string
     description: Link to the data product from which the tile content was extracted
     format: uri
-  - name: MoreInformationURL
+  - name: MoreContextURL
     type: string
-    description: Link to a resource containing more information about the data product, typically including raw data, metadata, documenation, additional insights, and links to related resources.
+    description: Link to a resource providing additional context about the data product and/or the relevant subject, typically including additional commentary and links to related resources.
+    format: uri
+  - name: TechDetailsURL
+    type: string
+    description: Link to a resource containing technical details about the data product, typically including raw data, metadata, and process descriptions.
     format: uri
 missingValues:
   - ''
