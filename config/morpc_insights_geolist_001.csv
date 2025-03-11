@@ -14,6 +14,7 @@ GEOIDFQ,sumlevel,GeoType,GeoName,sort
 0500000US39129,050,County,Pickaway County,1
 0500000US39141,050,County,Ross County,1
 0500000US39159,050,County,Union County,1
+1600000US3901154,160,Community,Alexandria,2
 1600000US3902680,160,Community,Ashville,2
 1600000US3903604,160,Community,Bellefontaine,2
 1600000US3903758,160,Community,Bexley,2
@@ -40,6 +41,7 @@ GEOIDFQ,sumlevel,GeoType,GeoName,sort
 1600000US3919456,160,Community,Lockbourne,2
 1600000US3920114,160,Community,London,2
 1600000US3920212,160,Community,Marble Cliff,2
+1600000US3947754,160,Community,Marion,2
 1600000US3921378,160,Community,Marysville,2
 1600000US3921434,160,Community,Minerva Park,2
 1600000US3922694,160,Community,Mount Sterling,2
