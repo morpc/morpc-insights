@@ -3,10 +3,10 @@
     "owner": "aporr_MORPC",
     "created": 1737728108000,
     "isOrgItem": true,
-    "modified": 1741578604000,
+    "modified": 1741925062000,
     "guid": null,
     "name": null,
-    "title": "MORPC Insights Platform",
+    "title": "MORPC Insights",
     "type": "Web Experience",
     "typeKeywords": [
         "Copy Item",
@@ -42,7 +42,7 @@
     "url": "https://experience.arcgis.com/experience/6386adc86d3b46b380187e49f0a617de",
     "proxyFilter": null,
     "access": "public",
-    "size": 3011471,
+    "size": 2704721,
     "subInfo": 0,
     "appCategories": [],
     "industries": [],
@@ -57,12 +57,12 @@
     "numComments": 0,
     "numRatings": 0,
     "avgRating": 0,
-    "numViews": 927,
+    "numViews": 1440,
     "itemControl": "admin",
     "scoreCompleteness": 41,
     "groupDesignations": null,
     "apiToken1ExpirationDate": -1,
     "apiToken2ExpirationDate": -1,
     "contentOrigin": "self",
-    "lastViewed": 1741575600000
+    "lastViewed": 1741924800000
 }
