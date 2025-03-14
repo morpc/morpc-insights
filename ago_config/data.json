@@ -21,12 +21,14 @@
             "mode": "AUTO_SCROLL",
             "type": "NORMAL",
             "layout": {
-                "LARGE": "layout_2639"
+                "LARGE": "layout_2639",
+                "MEDIUM": "layout_2920"
             },
             "isDefault": false,
             "isVisible": true,
             "label": "About",
-            "header": true
+            "header": true,
+            "footer": true
         },
         "page_22": {
             "id": "page_22",
@@ -40,7 +42,8 @@
             "isDefault": false,
             "isVisible": true,
             "label": "Communities",
-            "header": true
+            "header": true,
+            "footer": true
         },
         "page_23": {
             "id": "page_23",
@@ -54,7 +57,8 @@
             "isDefault": true,
             "isVisible": true,
             "label": "Region",
-            "header": true
+            "header": true,
+            "footer": true
         }
     },
     "layouts": {
@@ -15038,11 +15042,11 @@
                 "0": {
                     "type": "WIDGET",
                     "bbox": {
-                        "left": "211px",
+                        "left": "250.00px",
                         "top": "50%",
-                        "width": "539px",
+                        "width": "66.00%",
                         "height": "28.3%",
-                        "right": "10.00px",
+                        "right": "20px",
                         "bottom": "33px"
                     },
                     "widgetId": "widget_5077",
@@ -15052,9 +15056,10 @@
                         "autoProps": {
                             "left": true,
                             "right": false,
-                            "width": "AUTO",
+                            "width": "STRETCH",
                             "top": false,
-                            "bottom": true
+                            "bottom": true,
+                            "height": "AUTO"
                         }
                     },
                     "isPending": false
@@ -15063,22 +15068,26 @@
                     "type": "WIDGET",
                     "widgetId": "widget_5080",
                     "bbox": {
-                        "left": "10.00px",
-                        "right": "64.9%",
+                        "left": "20px",
+                        "right": "76.0%",
                         "top": "50%",
-                        "bottom": "36.3%",
-                        "width": "220px",
-                        "height": "75.00%"
+                        "bottom": "10.0%",
+                        "width": "220.00px",
+                        "height": "443.9064%"
                     },
                     "setting": {
                         "autoProps": {
                             "left": false,
                             "right": true,
-                            "top": false,
-                            "bottom": true
+                            "top": true,
+                            "bottom": false,
+                            "width": "CUSTOM",
+                            "height": {}
                         },
                         "vCenter": true,
-                        "hCenter": false
+                        "hCenter": false,
+                        "heightMode": "ratio",
+                        "aspectRatio": 0.42
                     }
                 }
             }
@@ -15443,6 +15452,711 @@
                 "12"
             ],
             "label": "Default"
+        },
+        "layout_2920": {
+            "type": "FLOW",
+            "content": {
+                "24": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5327",
+                    "bbox": {
+                        "left": "0px",
+                        "right": "1910px",
+                        "top": "0px",
+                        "bottom": "83px",
+                        "width": "1910px",
+                        "height": 103
+                    },
+                    "setting": {
+                        "heightMode": "fixed"
+                    }
+                },
+                "32": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5332",
+                    "bbox": {
+                        "left": "267px",
+                        "right": "567px",
+                        "top": "0px",
+                        "bottom": "600px",
+                        "width": "300px",
+                        "height": 620
+                    },
+                    "setting": {
+                        "heightMode": "auto"
+                    }
+                }
+            },
+            "order": [
+                "24",
+                "32"
+            ]
+        },
+        "layout_2921": {
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5328",
+                    "setting": {
+                        "heightMode": "fit"
+                    },
+                    "bbox": {
+                        "left": 0,
+                        "width": 12,
+                        "height": 83
+                    }
+                }
+            },
+            "type": "ROW",
+            "label": "Default",
+            "order": [
+                "0"
+            ],
+            "setting": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "number": [
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        "unit": "px"
+                    }
+                }
+            }
+        },
+        "layout_2922": {
+            "content": {
+                "1": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5329",
+                    "setting": {
+                        "autoProps": {
+                            "height": "CUSTOM"
+                        },
+                        "style": {
+                            "alignSelf": "center"
+                        }
+                    },
+                    "bbox": {
+                        "left": 9,
+                        "width": 3,
+                        "height": "65.6500%"
+                    }
+                },
+                "2": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5330",
+                    "setting": {
+                        "autoProps": {
+                            "height": "CUSTOM"
+                        },
+                        "style": {
+                            "alignSelf": "center"
+                        },
+                        "heightMode": "fixed",
+                        "aspectRatio": 0.09
+                    },
+                    "bbox": {
+                        "left": 2,
+                        "width": 7,
+                        "height": "65.6500%"
+                    }
+                },
+                "3": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5331",
+                    "setting": {
+                        "autoProps": {
+                            "height": "CUSTOM"
+                        },
+                        "style": {
+                            "alignSelf": "center"
+                        },
+                        "heightMode": "fixed",
+                        "aspectRatio": 0.48
+                    },
+                    "bbox": {
+                        "left": 0,
+                        "width": 2,
+                        "height": "99.5110%"
+                    }
+                }
+            },
+            "type": "ROW",
+            "label": "Default",
+            "setting": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "number": [
+                            10,
+                            10,
+                            10,
+                            10
+                        ],
+                        "unit": "px"
+                    }
+                }
+            },
+            "order": [
+                "3",
+                "2",
+                "1"
+            ]
+        },
+        "layout_2923": {
+            "content": {
+                "1": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_4711",
+                    "setting": {
+                        "autoProps": {
+                            "height": "CUSTOM"
+                        },
+                        "style": {
+                            "alignSelf": "center"
+                        }
+                    },
+                    "bbox": {
+                        "left": 0,
+                        "width": 9,
+                        "height": "35.00px"
+                    }
+                }
+            },
+            "type": "ROW",
+            "label": "Default",
+            "order": [
+                "1"
+            ],
+            "setting": {
+                "space": 5,
+                "style": {
+                    "padding": {
+                        "number": [
+                            10,
+                            10,
+                            10,
+                            10
+                        ],
+                        "unit": "px"
+                    }
+                }
+            }
+        },
+        "layout_2924": {
+            "content": {
+                "6": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_4713",
+                    "setting": {
+                        "autoProps": {
+                            "height": "STRETCH"
+                        }
+                    },
+                    "bbox": {
+                        "left": 0,
+                        "width": 2,
+                        "height": "36px"
+                    }
+                },
+                "7": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_4715",
+                    "setting": {
+                        "autoProps": {
+                            "height": "STRETCH"
+                        }
+                    },
+                    "bbox": {
+                        "left": 2,
+                        "width": 2,
+                        "height": "36px"
+                    }
+                },
+                "8": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_4717",
+                    "setting": {
+                        "autoProps": {
+                            "height": "STRETCH"
+                        }
+                    },
+                    "bbox": {
+                        "left": 4,
+                        "width": 3,
+                        "height": "36px"
+                    }
+                },
+                "9": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_4719",
+                    "setting": {
+                        "autoProps": {
+                            "height": "STRETCH"
+                        }
+                    },
+                    "bbox": {
+                        "left": 7,
+                        "width": 3,
+                        "height": "36px"
+                    }
+                },
+                "10": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_4721",
+                    "setting": {
+                        "autoProps": {
+                            "height": "STRETCH"
+                        }
+                    },
+                    "bbox": {
+                        "left": 10,
+                        "width": 2,
+                        "height": "36px"
+                    }
+                }
+            },
+            "type": "ROW",
+            "label": "Default",
+            "order": [
+                "6",
+                "7",
+                "8",
+                "9",
+                "10"
+            ],
+            "setting": {
+                "space": 0,
+                "style": {
+                    "padding": {
+                        "number": [
+                            10,
+                            7,
+                            10,
+                            7
+                        ],
+                        "unit": "px"
+                    }
+                }
+            }
+        },
+        "layout_2925": {
+            "type": "FIXED",
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_4714",
+                    "bbox": {
+                        "left": "0.0%",
+                        "right": "0.0%",
+                        "top": "0.0%",
+                        "bottom": "0.0%",
+                        "width": "100.0%",
+                        "height": "100.0%"
+                    },
+                    "setting": {
+                        "autoProps": {
+                            "right": false,
+                            "left": true,
+                            "top": true,
+                            "bottom": false
+                        },
+                        "vCenter": false,
+                        "hCenter": false
+                    }
+                }
+            },
+            "order": [
+                "0"
+            ],
+            "label": "Default"
+        },
+        "layout_2926": {
+            "type": "FIXED",
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_4716",
+                    "bbox": {
+                        "left": "0.00%",
+                        "right": "0.0%",
+                        "top": "0.0%",
+                        "bottom": "0.0%",
+                        "width": "100.00%",
+                        "height": "100.0%"
+                    },
+                    "setting": {
+                        "autoProps": {
+                            "right": true,
+                            "left": false,
+                            "top": true,
+                            "bottom": false
+                        },
+                        "vCenter": false,
+                        "hCenter": false,
+                        "lockLayout": false
+                    }
+                }
+            },
+            "order": [
+                "0"
+            ],
+            "label": "Default"
+        },
+        "layout_2927": {
+            "type": "FIXED",
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_4718",
+                    "bbox": {
+                        "left": "0.0%",
+                        "right": "0.0%",
+                        "top": "0.0%",
+                        "bottom": "0.0%",
+                        "width": "100.0%",
+                        "height": "100.0%"
+                    },
+                    "setting": {
+                        "autoProps": {
+                            "right": false,
+                            "left": true,
+                            "top": true,
+                            "bottom": false
+                        },
+                        "vCenter": false,
+                        "hCenter": false
+                    }
+                }
+            },
+            "order": [
+                "0"
+            ],
+            "label": "Default"
+        },
+        "layout_2928": {
+            "type": "FIXED",
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_4720",
+                    "bbox": {
+                        "left": "0.00%",
+                        "right": "0.6%",
+                        "top": "0.0%",
+                        "bottom": "0.0%",
+                        "width": "100.00%",
+                        "height": "100.0%"
+                    },
+                    "setting": {
+                        "autoProps": {
+                            "right": true,
+                            "left": false,
+                            "top": true,
+                            "bottom": false
+                        },
+                        "vCenter": false,
+                        "hCenter": false
+                    }
+                }
+            },
+            "order": [
+                "0"
+            ],
+            "label": "Default"
+        },
+        "layout_2929": {
+            "type": "FIXED",
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_4722",
+                    "bbox": {
+                        "left": "0.00%",
+                        "right": "0.0%",
+                        "top": "0.0%",
+                        "bottom": "0.0%",
+                        "width": "100.00%",
+                        "height": "100.0%"
+                    },
+                    "setting": {
+                        "autoProps": {
+                            "right": true,
+                            "left": false,
+                            "top": true,
+                            "bottom": false
+                        },
+                        "vCenter": false,
+                        "hCenter": false
+                    }
+                }
+            },
+            "order": [
+                "0"
+            ],
+            "label": "Default"
+        },
+        "layout_2930": {
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_4724",
+                    "setting": {
+                        "autoProps": {
+                            "height": "CUSTOM"
+                        },
+                        "style": {
+                            "alignSelf": "center"
+                        },
+                        "heightMode": "fixed",
+                        "aspectRatio": 0.48
+                    },
+                    "bbox": {
+                        "left": 0,
+                        "width": 12,
+                        "height": "100.00%"
+                    }
+                }
+            },
+            "type": "ROW",
+            "label": "Default",
+            "order": [
+                "0"
+            ],
+            "setting": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "number": [
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        "unit": "px"
+                    }
+                }
+            }
+        },
+        "layout_2931": {
+            "type": "FIXED",
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_4725",
+                    "bbox": {
+                        "left": "0px",
+                        "right": "54.6%",
+                        "top": "50%",
+                        "bottom": "14.5%",
+                        "width": "72px",
+                        "height": "63px"
+                    },
+                    "setting": {
+                        "autoProps": {
+                            "right": true,
+                            "left": false,
+                            "top": false,
+                            "bottom": true
+                        },
+                        "vCenter": true,
+                        "hCenter": false
+                    }
+                },
+                "1": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_4726",
+                    "bbox": {
+                        "left": "68.00px",
+                        "right": "-1.3%",
+                        "top": "50%",
+                        "bottom": "18.8%",
+                        "width": "89px",
+                        "height": "44px"
+                    },
+                    "setting": {
+                        "autoProps": {
+                            "right": true,
+                            "left": false,
+                            "top": false,
+                            "bottom": true
+                        },
+                        "hCenter": false,
+                        "vCenter": true
+                    }
+                }
+            },
+            "order": [
+                "0",
+                "1"
+            ],
+            "label": "Default"
+        },
+        "layout_2932": {
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5333",
+                    "setting": {
+                        "heightMode": "fit"
+                    },
+                    "bbox": {
+                        "left": 0,
+                        "width": 12,
+                        "height": "600px"
+                    }
+                }
+            },
+            "type": "ROW",
+            "label": "Default",
+            "order": [
+                "0"
+            ]
+        },
+        "layout_2933": {
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5334",
+                    "bbox": {
+                        "width": "984px",
+                        "height": 168
+                    },
+                    "setting": {
+                        "autoProps": {
+                            "height": "AUTO"
+                        }
+                    }
+                },
+                "1": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5335",
+                    "bbox": {
+                        "width": "800px",
+                        "height": "378px"
+                    },
+                    "setting": {
+                        "autoProps": {
+                            "height": "AUTO"
+                        }
+                    }
+                }
+            },
+            "type": "COLUMN",
+            "label": "Default",
+            "order": [
+                "0",
+                "1"
+            ]
+        },
+        "layout_2934": {
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "setting": {
+                        "autoProps": {
+                            "height": "AUTO"
+                        }
+                    },
+                    "bbox": {
+                        "left": 0,
+                        "width": 12,
+                        "height": "148px"
+                    },
+                    "widgetId": "widget_5126"
+                }
+            },
+            "type": "ROW",
+            "label": "Default",
+            "order": [
+                "0"
+            ]
+        },
+        "layout_2935": {
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5336",
+                    "setting": {
+                        "autoProps": {
+                            "height": "AUTO"
+                        }
+                    },
+                    "bbox": {
+                        "left": 0,
+                        "width": 7,
+                        "height": "358px"
+                    }
+                },
+                "1": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5337",
+                    "setting": {
+                        "autoProps": {
+                            "height": "AUTO"
+                        }
+                    },
+                    "bbox": {
+                        "left": 7,
+                        "width": 5,
+                        "height": "358px"
+                    }
+                }
+            },
+            "type": "ROW",
+            "label": "Default",
+            "order": [
+                "0",
+                "1"
+            ]
+        },
+        "layout_2936": {
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5129",
+                    "bbox": {
+                        "width": "161px",
+                        "height": "53px"
+                    },
+                    "setting": {
+                        "autoProps": {
+                            "height": "AUTO"
+                        }
+                    }
+                }
+            },
+            "type": "COLUMN",
+            "label": "Default",
+            "order": [
+                "0"
+            ]
+        },
+        "layout_2937": {
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5115",
+                    "bbox": {
+                        "width": "396px",
+                        "height": "53px"
+                    },
+                    "setting": {
+                        "autoProps": {
+                            "height": "AUTO"
+                        }
+                    }
+                }
+            },
+            "type": "COLUMN",
+            "label": "Default",
+            "order": [
+                "0"
+            ]
         }
     },
     "exbVersion": "1.17.0",
@@ -29960,10 +30674,7 @@
                     "oneByOneEffect": null
                 },
                 "linkParam": {
-                    "linkType": "WEB_ADDRESS",
-                    "openType": "_self",
-                    "value": "https://experience.arcgis.com/experience/6386adc86d3b46b380187e49f0a617de",
-                    "expression": null
+                    "linkType": "NONE"
                 }
             },
             "id": "widget_2757",
@@ -29982,7 +30693,10 @@
                     "altText": "",
                     "toolTip": "",
                     "linkParam": {
-                        "linkType": "NONE"
+                        "linkType": "WEB_ADDRESS",
+                        "openType": "_self",
+                        "value": "https://morpc.org/insights",
+                        "expression": null
                     },
                     "scale": "Fit",
                     "imageParam": {
@@ -31122,6 +31836,9 @@
                         "direction": "H"
                     },
                     "oneByOneEffect": null
+                },
+                "linkParam": {
+                    "linkType": "NONE"
                 }
             },
             "id": "widget_2779",
@@ -31142,7 +31859,7 @@
                     "linkParam": {
                         "linkType": "WEB_ADDRESS",
                         "openType": "_self",
-                        "value": "https://experience.arcgis.com/experience/6386adc86d3b46b380187e49f0a617de/page/Region-Level/?data_filter=dataSource_13-0:GeographyType%3D%27Region%27",
+                        "value": "https://morpc.org/insights",
                         "expression": null
                     },
                     "scale": "Fit",
@@ -43601,7 +44318,8 @@
             "id": "widget_4713",
             "layouts": {
                 "DEFAULT": {
-                    "LARGE": "layout_2645"
+                    "LARGE": "layout_2645",
+                    "MEDIUM": "layout_2925"
                 }
             },
             "style": {
@@ -43745,7 +44463,8 @@
             "id": "widget_4715",
             "layouts": {
                 "DEFAULT": {
-                    "LARGE": "layout_2646"
+                    "LARGE": "layout_2646",
+                    "MEDIUM": "layout_2926"
                 }
             }
         },
@@ -43876,7 +44595,8 @@
             "id": "widget_4717",
             "layouts": {
                 "DEFAULT": {
-                    "LARGE": "layout_2647"
+                    "LARGE": "layout_2647",
+                    "MEDIUM": "layout_2927"
                 }
             }
         },
@@ -44007,7 +44727,8 @@
             "id": "widget_4719",
             "layouts": {
                 "DEFAULT": {
-                    "LARGE": "layout_2648"
+                    "LARGE": "layout_2648",
+                    "MEDIUM": "layout_2928"
                 }
             }
         },
@@ -44138,7 +44859,8 @@
             "id": "widget_4721",
             "layouts": {
                 "DEFAULT": {
-                    "LARGE": "layout_2649"
+                    "LARGE": "layout_2649",
+                    "MEDIUM": "layout_2929"
                 }
             }
         },
@@ -44294,16 +45016,14 @@
                     "oneByOneEffect": null
                 },
                 "linkParam": {
-                    "linkType": "WEB_ADDRESS",
-                    "openType": "_self",
-                    "value": "https://experience.arcgis.com/experience/6386adc86d3b46b380187e49f0a617de",
-                    "expression": null
+                    "linkType": "NONE"
                 }
             },
             "id": "widget_4724",
             "layouts": {
                 "DEFAULT": {
-                    "LARGE": "layout_2651"
+                    "LARGE": "layout_2651",
+                    "MEDIUM": "layout_2931"
                 }
             }
         },
@@ -44316,7 +45036,10 @@
                     "altText": "",
                     "toolTip": "",
                     "linkParam": {
-                        "linkType": "NONE"
+                        "linkType": "WEB_ADDRESS",
+                        "openType": "_self",
+                        "value": "https://morpc.org/insights",
+                        "expression": null
                     },
                     "scale": "Fit",
                     "imageParam": {
@@ -47087,10 +47810,7 @@
                     "oneByOneEffect": null
                 },
                 "linkParam": {
-                    "linkType": "WEB_ADDRESS",
-                    "openType": "_self",
-                    "value": "https://experience.arcgis.com/experience/6386adc86d3b46b380187e49f0a617de",
-                    "expression": null
+                    "linkType": "NONE"
                 }
             },
             "id": "widget_4813",
@@ -47109,7 +47829,10 @@
                     "altText": "",
                     "toolTip": "",
                     "linkParam": {
-                        "linkType": "NONE"
+                        "linkType": "WEB_ADDRESS",
+                        "openType": "_self",
+                        "value": "https://morpc.org/insights",
+                        "expression": null
                     },
                     "scale": "Fit",
                     "imageParam": {
@@ -53342,10 +54065,7 @@
                     "oneByOneEffect": null
                 },
                 "linkParam": {
-                    "linkType": "WEB_ADDRESS",
-                    "openType": "_self",
-                    "value": "https://experience.arcgis.com/experience/6386adc86d3b46b380187e49f0a617de",
-                    "expression": null
+                    "linkType": "NONE"
                 }
             },
             "id": "widget_4937",
@@ -53366,7 +54086,7 @@
                     "linkParam": {
                         "linkType": "WEB_ADDRESS",
                         "openType": "_self",
-                        "value": "https://experience.arcgis.com/experience/6386adc86d3b46b380187e49f0a617de/page/Region-Level/?data_filter=dataSource_13-0:GeographyType%3D%27Region%27",
+                        "value": "https://morpc.org/insights",
                         "expression": null
                     },
                     "scale": "Fit",
@@ -57588,9 +58308,9 @@
         "widget_5077": {
             "uri": "widgets/common/text/",
             "version": "1.17.0",
-            "label": "Text 903",
+            "label": "Counties footer text",
             "config": {
-                "text": "<p style=\"text-align: center;\"><span style=\"font-size: 13px; color: rgb(54, 80, 114);\">﻿</span><span style=\"color: rgb(54, 80, 114);\">MORPC Insights was made possible in part by a 2024 grant from The Columbus Foundation</span></p>",
+                "text": "<p style=\"text-align: center;\"><span style=\"font-size: 17px; color: rgb(54, 80, 114);\">﻿MORPC Insights was made possible in part by a 2024 grant from The Columbus Foundation</span></p>",
                 "style": {
                     "verticalAlign": "start",
                     "wrap": true,
@@ -57602,7 +58322,7 @@
         "widget_5080": {
             "uri": "widgets/common/button/",
             "version": "1.17.0",
-            "label": "Button 649",
+            "label": "Counties footer button",
             "config": {
                 "functionConfig": {
                     "text": "",
@@ -58624,7 +59344,7 @@
             "version": "1.17.0",
             "label": "About text 1",
             "config": {
-                "text": "<p><span style=\"font-size: 16px;\">The </span><a href=\"https://www.morpc.org\" target=\"_blank\" data-uniqueid=\"9e0984cb_cb34_0527_8cb7_afda9cfa1cca\" data-dsid=\"\" data-link=\"%7B%22linkType%22%3A%22WEB_ADDRESS%22%2C%22openType%22%3A%22_blank%22%2C%22value%22%3A%22https%3A%2F%2Fwww.morpc.org%22%2C%22expression%22%3Anull%7D\" style=\"font-size: 16px;\">Mid-Ohio Regional Planning Commission (MORPC)</a><span style=\"font-size: 16px;\"> serves as a trusted regional resource for information and subject matter expertise across a range of topical domains. MORPC has expanded from transportation planning origins to also provide critical data and insights in the closely related areas of housing and community development, environmental sustainability, and economic development for the 15-County Central Ohio region.</span></p><p><br></p><p><span style=\"font-size: 16px;\">For years, MORPC has provided the most commonly requested geospatial data (maps) via our </span><a href=\"https://public-morpc.hub.arcgis.com/\" target=\"_blank\" data-uniqueid=\"a7d9f52c_c8f9_74dc_b307_1e667a78cee0\" data-dsid=\"\" data-link=\"%7B%22linkType%22%3A%22WEB_ADDRESS%22%2C%22openType%22%3A%22_blank%22%2C%22value%22%3A%22https%3A%2F%2Fpublic-morpc.hub.arcgis.com%2F%22%2C%22expression%22%3Anull%7D\" style=\"font-size: 16px;\">Mid-Ohio Open Data site (MOOD)</a><span style=\"font-size: 16px;\"> and provided a rather modest subset of other population and demographic data resources via our </span><a href=\"https://morpc.org/popdata\" target=\"_blank\" data-uniqueid=\"f7d8baa8_985d_fc52_5793_83309e8c744f\" data-dsid=\"\" data-link=\"%7B%22linkType%22%3A%22WEB_ADDRESS%22%2C%22openType%22%3A%22_blank%22%2C%22value%22%3A%22https%3A%2F%2Fmorpc.org%2Fpopdata%22%2C%22expression%22%3Anull%7D\" style=\"font-size: 16px;\">Population Resource Hub</a><span style=\"font-size: 16px;\">. Provision of other types of data and analysis have been largely limited to ad hoc email requests and referral to one-off web resources. The need to enhance our self-service online data products, in a scalable way, drove the development of a new MORPC Insights platform.</span></p><p><span style=\"font-size: 16px;\">With generous financial support from </span><a href=\"https://www.columbusfoundation.org/\" target=\"_blank\" data-uniqueid=\"0d1b9cd0_6123_9783_4817_181aeb26e9bc\" data-dsid=\"\" data-link=\"%7B%22linkType%22%3A%22WEB_ADDRESS%22%2C%22openType%22%3A%22_blank%22%2C%22value%22%3A%22https%3A%2F%2Fwww.columbusfoundation.org%2F%22%2C%22expression%22%3Anull%7D\" style=\"font-size: 16px;\">The Columbus Foundation</a><span style=\"font-size: 16px;\">, we primarily aim to improve upon three areas of service delivery during Phase I implementation of the platform: (1) aggregate or catalogue existing disparate resources into the platform, (2) make local data more easily accessible by all users, and (3) provide insights about the data sourced from subject matter experts.</span></p><p><br></p><p><span style=\"font-size: 16px;\">In order to improve product consistency and mitigate data maintenance burdens, much of Phase I development entailed behind the scenes work on data standards, data pipelines, process documentation, and the configuration of the ESRI Experience Builder application itself. Standardization and semi-automation have proven to be absolutely necessary to empower a small team to manage such a large breadth and depth of living data products.</span></p><p><br></p><p><span style=\"font-size: 16px;\">Looking ahead, we will be continually adding MORPC-produced content to the platform. The platform will supplant the existing Population Resource Hub along with a handful of other siloed web resources. Two additional phases of the project are planned, pending available resources. Phase II is planned to feature comparisons of Central Ohio to other large metropolitan areas around the county, while Phase III would invite regional partners to contribute their data and expertise to the platform. All inquiries may be directed to </span><a href=\"mailto:dataandmaps@morpc.org\" target=\"_top\" data-uniqueid=\"00f4059d_b100_28ab_988b_8bb0c349ae06\" data-dsid=\"\" data-link=\"%7B%22linkType%22%3A%22WEB_ADDRESS%22%2C%22openType%22%3A%22_top%22%2C%22value%22%3A%22mailto%3Adataandmaps%40morpc.org%22%2C%22expression%22%3Anull%7D\" style=\"font-size: 16px;\">dataandmaps@morpc.org</a><span style=\"font-size: 16px;\">.</span></p><p><br></p><p><span style=\"font-size: 16px;\">Insights is different from many such platforms in that it is not meant to be a source for data. Rather, it is meant to be a forum to spotlight interesting data that lives elsewhere and help the reader understand the story that data is intended to tell. You can think of Insights like the front page of a newspaper. If you see something you like, just follow the links to go “below the fold” and get the rest of the story!</span></p><p><br></p><p><span style=\"font-size: 16px;\">Each tile displayed in the platform includes links to three related resources which are tailored for our various Data User Personas.</span></p><p><br></p><p><span style=\"font-size: 16px;\">The “Explore” button (bar chart icon) will take you to the underlying data product that is featured on the tile, which typically includes access to more detailed data and higher-resolution visualizations and sometimes an interactive web app. Target personas are Manager Marco and Decisive Delaney.</span></p><p><br></p><p><span style=\"font-size: 16px;\">The “Get context” button (document icon) will take you to a fact sheet that provides extended commentary and links to related resources and may provide additional data or figures to help contextualize the information depicted by the tileset. Target personas are Engaged Elaine and Hopeful Hadiya.</span></p><p><br></p><p><span style=\"font-size: 16px;\">The “Dig deeper” button (database icon) will take you to a “data kit” that provides the raw data, metadata, methodology, and other technical details about the tileset and how it was produced. Target personas are Savvy Sonja, Specialist Samir, and Coding Corey.</span></p>",
+                "text": "<p><span style=\"font-size: 16px;\">The </span><a href=\"https://www.morpc.org\" target=\"_blank\" data-uniqueid=\"9e0984cb_cb34_0527_8cb7_afda9cfa1cca\" data-dsid=\"\" data-link=\"%7B%22linkType%22%3A%22WEB_ADDRESS%22%2C%22openType%22%3A%22_blank%22%2C%22value%22%3A%22https%3A%2F%2Fwww.morpc.org%22%2C%22expression%22%3Anull%7D\" style=\"font-size: 16px;\">Mid-Ohio Regional Planning Commission (MORPC)</a><span style=\"font-size: 16px;\"> serves as a trusted regional resource for information and subject matter expertise across a range of topical domains. MORPC has expanded from transportation planning origins to also provide critical data and insights in the closely related areas of housing and community development, environmental sustainability, and economic development for the 15-County Central Ohio region.</span></p><p><br></p><p><span style=\"font-size: 16px;\">For years, MORPC has provided the most commonly requested geospatial data (maps) via our </span><a href=\"https://public-morpc.hub.arcgis.com/\" target=\"_blank\" data-uniqueid=\"a7d9f52c_c8f9_74dc_b307_1e667a78cee0\" data-dsid=\"\" data-link=\"%7B%22linkType%22%3A%22WEB_ADDRESS%22%2C%22openType%22%3A%22_blank%22%2C%22value%22%3A%22https%3A%2F%2Fpublic-morpc.hub.arcgis.com%2F%22%2C%22expression%22%3Anull%7D\" style=\"font-size: 16px;\">Mid-Ohio Open Data site (MOOD)</a><span style=\"font-size: 16px;\"> and provided a rather modest subset of other population and demographic data resources via our </span><a href=\"https://morpc.org/popdata\" target=\"_blank\" data-uniqueid=\"f7d8baa8_985d_fc52_5793_83309e8c744f\" data-dsid=\"\" data-link=\"%7B%22linkType%22%3A%22WEB_ADDRESS%22%2C%22openType%22%3A%22_blank%22%2C%22value%22%3A%22https%3A%2F%2Fmorpc.org%2Fpopdata%22%2C%22expression%22%3Anull%7D\" style=\"font-size: 16px;\">Population Resource Hub</a><span style=\"font-size: 16px;\">. Provision of other types of data and analysis have been largely limited to ad hoc email requests and referral to one-off web resources. The need to enhance our self-service online data products, in a scalable way, drove the development of a new MORPC Insights platform.</span></p><p><br></p><p><span style=\"font-size: 16px;\">With generous financial support from </span><a href=\"https://www.columbusfoundation.org/\" target=\"_blank\" data-uniqueid=\"0d1b9cd0_6123_9783_4817_181aeb26e9bc\" data-dsid=\"\" data-link=\"%7B%22linkType%22%3A%22WEB_ADDRESS%22%2C%22openType%22%3A%22_blank%22%2C%22value%22%3A%22https%3A%2F%2Fwww.columbusfoundation.org%2F%22%2C%22expression%22%3Anull%7D\" style=\"font-size: 16px;\">The Columbus Foundation</a><span style=\"font-size: 16px;\">, we primarily aim to improve upon three areas of service delivery during Phase I implementation of the platform: (1) aggregate or catalogue existing disparate resources into the platform, (2) make local data more easily accessible by all users, and (3) provide insights about the data sourced from subject matter experts.</span></p><p><br></p><p><span style=\"font-size: 16px;\">In order to improve product consistency and mitigate data maintenance burdens, much of Phase I development entailed behind the scenes work on data standards, data pipelines, process documentation, and the configuration of the ESRI Experience Builder application itself. Standardization and semi-automation have proven to be absolutely necessary to empower a small team to manage such a large breadth and depth of living data products.</span></p><p><br></p><p><span style=\"font-size: 16px;\">Looking ahead, we will be continually adding MORPC-produced content to the platform. The platform will supplant the existing Population Resource Hub along with a handful of other siloed web resources. Two additional phases of the project are planned, pending available resources. Phase II is planned to feature comparisons of Central Ohio to other large metropolitan areas around the county, while Phase III would invite regional partners to contribute their data and expertise to the platform. All inquiries may be directed to </span><a href=\"mailto:dataandmaps@morpc.org\" target=\"_top\" data-uniqueid=\"00f4059d_b100_28ab_988b_8bb0c349ae06\" data-dsid=\"\" data-link=\"%7B%22linkType%22%3A%22WEB_ADDRESS%22%2C%22openType%22%3A%22_top%22%2C%22value%22%3A%22mailto%3Adataandmaps%40morpc.org%22%2C%22expression%22%3Anull%7D\" style=\"font-size: 16px;\">dataandmaps@morpc.org</a><span style=\"font-size: 16px;\">.</span></p><p><br></p><p><span style=\"font-size: 16px;\">Insights is different from many such platforms in that it is not meant to be a source for data. Rather, it is meant to be a forum to spotlight interesting data that lives elsewhere and help the reader understand the story that data is intended to tell. You can think of Insights like the front page of a newspaper. If you see something you like, just follow the links to go “below the fold” and get the rest of the story!</span></p><p><br></p><p><span style=\"font-size: 16px;\">Each tile displayed in the platform includes links to three related resources which are tailored for our various Data User Personas.</span></p><p><br></p><p><span style=\"font-size: 16px;\">The “Explore” button (bar chart icon) will take you to the underlying data product that is featured on the tile, which typically includes access to more detailed data and higher-resolution visualizations and sometimes an interactive web app. Target personas are Manager Marco and Decisive Delaney.</span></p><p><br></p><p><span style=\"font-size: 16px;\">Coming soon:  The “Get context” button (document icon) will take you to a fact sheet that provides extended commentary and links to related resources and may provide additional data or figures to help contextualize the information depicted by the tileset. Target personas are Engaged Elaine and Hopeful Hadiya.</span></p><p><br></p><p><span style=\"font-size: 16px;\">The “Dig deeper” button (database icon) will take you to a “data kit” that provides the raw data, metadata, methodology, and other technical details about the tileset and how it was produced. Target personas are Savvy Sonja, Specialist Samir, and Coding Corey.</span></p>",
                 "style": {
                     "wrap": true
                 }
@@ -61630,6 +62350,263 @@
                 }
             ],
             "useDataSourcesEnabled": true
+        },
+        "widget_5327": {
+            "uri": "widgets/layout/row/",
+            "version": "1.17.0",
+            "label": "About header",
+            "config": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "number": [
+                            10
+                        ],
+                        "unit": "px"
+                    }
+                }
+            },
+            "id": "widget_5327",
+            "layouts": {
+                "DEFAULT": {
+                    "MEDIUM": "layout_2921"
+                }
+            }
+        },
+        "widget_5328": {
+            "uri": "widgets/layout/row/",
+            "version": "1.17.0",
+            "label": "About header row",
+            "config": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "number": [
+                            10
+                        ],
+                        "unit": "px"
+                    }
+                }
+            },
+            "id": "widget_5328",
+            "style": {
+                "background": {
+                    "color": "var(--org-header-color)",
+                    "fillType": "fill",
+                    "image": {
+                        "url": ""
+                    }
+                }
+            },
+            "layouts": {
+                "DEFAULT": {
+                    "MEDIUM": "layout_2922"
+                }
+            }
+        },
+        "widget_5329": {
+            "uri": "widgets/layout/row/",
+            "version": "1.17.0",
+            "label": "About page search row",
+            "config": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "number": [
+                            10
+                        ],
+                        "unit": "px"
+                    }
+                }
+            },
+            "id": "widget_5329",
+            "layouts": {
+                "DEFAULT": {
+                    "MEDIUM": "layout_2923"
+                }
+            }
+        },
+        "widget_5330": {
+            "uri": "widgets/layout/row/",
+            "version": "1.17.0",
+            "label": "About header page selector row",
+            "config": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "number": [
+                            10
+                        ],
+                        "unit": "px"
+                    }
+                }
+            },
+            "id": "widget_5330",
+            "layouts": {
+                "DEFAULT": {
+                    "MEDIUM": "layout_2924"
+                }
+            }
+        },
+        "widget_5331": {
+            "uri": "widgets/layout/row/",
+            "version": "1.17.0",
+            "label": "About header logo row",
+            "config": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "number": [
+                            10
+                        ],
+                        "unit": "px"
+                    }
+                }
+            },
+            "id": "widget_5331",
+            "layouts": {
+                "DEFAULT": {
+                    "MEDIUM": "layout_2930"
+                }
+            }
+        },
+        "widget_5332": {
+            "uri": "widgets/layout/row/",
+            "version": "1.17.0",
+            "label": "About content",
+            "config": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "number": [
+                            10
+                        ],
+                        "unit": "px"
+                    }
+                }
+            },
+            "id": "widget_5332",
+            "layouts": {
+                "DEFAULT": {
+                    "MEDIUM": "layout_2932"
+                }
+            }
+        },
+        "widget_5333": {
+            "uri": "widgets/layout/column/",
+            "version": "1.17.0",
+            "label": "About main column",
+            "config": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "space": [
+                            10
+                        ],
+                        "unit": "px"
+                    },
+                    "justifyContent": "flex-start",
+                    "alignItems": "stretch"
+                }
+            },
+            "id": "widget_5333",
+            "layouts": {
+                "DEFAULT": {
+                    "MEDIUM": "layout_2933"
+                }
+            }
+        },
+        "widget_5334": {
+            "uri": "widgets/layout/row/",
+            "version": "1.17.0",
+            "label": "About headline row",
+            "config": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "number": [
+                            10
+                        ],
+                        "unit": "px"
+                    }
+                }
+            },
+            "id": "widget_5334",
+            "layouts": {
+                "DEFAULT": {
+                    "MEDIUM": "layout_2934"
+                }
+            }
+        },
+        "widget_5335": {
+            "uri": "widgets/layout/row/",
+            "version": "1.17.0",
+            "label": "About content row",
+            "config": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "number": [
+                            10
+                        ],
+                        "unit": "px"
+                    }
+                }
+            },
+            "id": "widget_5335",
+            "layouts": {
+                "DEFAULT": {
+                    "MEDIUM": "layout_2935"
+                }
+            }
+        },
+        "widget_5336": {
+            "uri": "widgets/layout/column/",
+            "version": "1.17.0",
+            "label": "About content left column",
+            "config": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "space": [
+                            10
+                        ],
+                        "unit": "px"
+                    },
+                    "justifyContent": "flex-start",
+                    "alignItems": "stretch"
+                }
+            },
+            "id": "widget_5336",
+            "layouts": {
+                "DEFAULT": {
+                    "MEDIUM": "layout_2936"
+                }
+            }
+        },
+        "widget_5337": {
+            "uri": "widgets/layout/column/",
+            "version": "1.17.0",
+            "label": "About content right column",
+            "config": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "space": [
+                            10
+                        ],
+                        "unit": "px"
+                    },
+                    "justifyContent": "flex-start",
+                    "alignItems": "stretch"
+                }
+            },
+            "id": "widget_5337",
+            "layouts": {
+                "DEFAULT": {
+                    "MEDIUM": "layout_2937"
+                }
+            }
         }
     },
     "widgetsManifest": {},
@@ -64614,7 +65591,7 @@
             "page_23": []
         }
     ],
-    "timestamp": 1741925052175,
+    "timestamp": 1741964150901,
     "customTheme": {
         "colors": {
             "light": "#ffffff",
@@ -64643,7 +65620,7 @@
             "LARGE": "layout_2850"
         },
         "height": {
-            "LARGE": 118,
+            "LARGE": "118px",
             "SMALL": "120"
         },
         "backgroundColor": "var(--org-header-color)"
@@ -64673,5 +65650,5 @@
             ]
         }
     },
-    "publishTimestamp": 1741925062418
+    "publishTimestamp": 1741964155466
 }
