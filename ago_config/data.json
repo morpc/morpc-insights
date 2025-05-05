@@ -2787,13 +2787,13 @@
                     "widgetId": "widget_2379",
                     "setting": {
                         "autoProps": {
-                            "height": "AUTO"
+                            "height": "CUSTOM"
                         }
                     },
                     "bbox": {
                         "left": 0,
                         "width": 12,
-                        "height": "100.0000%"
+                        "height": "100.00%"
                     }
                 }
             },
@@ -2861,7 +2861,7 @@
             ],
             "setting": {
                 "justifyContent": "flex-start",
-                "space": 0,
+                "space": 5,
                 "padding": {
                     "number": [
                         0,
@@ -2880,7 +2880,7 @@
                     "widgetId": "widget_5459",
                     "setting": {
                         "autoProps": {
-                            "height": "AUTO"
+                            "height": "CUSTOM"
                         },
                         "style": {
                             "alignSelf": "center"
@@ -2889,7 +2889,7 @@
                     "bbox": {
                         "left": 0,
                         "width": 2,
-                        "height": 68
+                        "height": "95.00%"
                     }
                 },
                 "1": {
@@ -2960,7 +2960,7 @@
                     },
                     "setting": {
                         "autoProps": {
-                            "height": "AUTO",
+                            "height": "STRETCH",
                             "width": "CUSTOM"
                         }
                     }
@@ -2973,7 +2973,16 @@
             ],
             "setting": {
                 "justifyContent": "center",
-                "space": 0
+                "space": 0,
+                "padding": {
+                    "number": [
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "unit": "px"
+                }
             }
         },
         "layout_3052": {
@@ -3006,26 +3015,10 @@
             }
         },
         "layout_3053": {
-            "content": {
-                "0": {
-                    "type": "WIDGET",
-                    "widgetId": "widget_5415",
-                    "bbox": {
-                        "width": "159px",
-                        "height": "34px"
-                    },
-                    "setting": {
-                        "autoProps": {
-                            "height": "AUTO"
-                        }
-                    }
-                }
-            },
+            "content": {},
             "type": "COLUMN",
             "label": "Default",
-            "order": [
-                "0"
-            ],
+            "order": [],
             "setting": {
                 "justifyContent": "center",
                 "space": 0
@@ -3357,26 +3350,10 @@
             "label": "Default"
         },
         "layout_3087": {
-            "content": {
-                "0": {
-                    "type": "WIDGET",
-                    "widgetId": "widget_5415",
-                    "bbox": {
-                        "width": "159px",
-                        "height": "34px"
-                    },
-                    "setting": {
-                        "autoProps": {
-                            "height": "AUTO"
-                        }
-                    }
-                }
-            },
+            "content": {},
             "type": "COLUMN",
             "label": "Default",
-            "order": [
-                "0"
-            ],
+            "order": [],
             "setting": {
                 "justifyContent": "center",
                 "space": 0
@@ -5903,9 +5880,21 @@
                     }
                 },
                 "noDataMessage": "",
-                "sortOpen": true,
+                "sortOpen": false,
                 "hidePageTotal": false,
-                "filterOpen": false
+                "filterOpen": false,
+                "sorts": [
+                    {
+                        "ruleOptionName": "Option0",
+                        "isEditOptionName": false,
+                        "rule": [
+                            {
+                                "jimuFieldName": "Priority",
+                                "order": "DESC"
+                            }
+                        ]
+                    }
+                ]
             },
             "id": "widget_926",
             "layouts": {
@@ -5917,11 +5906,13 @@
             },
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_3",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_3",
-                    "fields": []
+                    "dataViewId": "selection",
+                    "fields": [
+                        "Priority"
+                    ]
                 }
             ],
             "enableDataAction": false,
@@ -5960,7 +5951,7 @@
                                 {
                                     "type": "FIELD",
                                     "exp": "{ThumbnailURL}",
-                                    "dataSourceId": "dataSource_21-0-dataView_3",
+                                    "dataSourceId": "dataSource_21-0-selection",
                                     "jimuFieldName": "ThumbnailURL",
                                     "isFromRepeatedDataSourceContext": true
                                 }
@@ -5982,7 +5973,7 @@
                             {
                                 "type": "FIELD",
                                 "exp": "{ThumbnailURL}",
-                                "dataSourceId": "dataSource_21-0-dataView_3",
+                                "dataSourceId": "dataSource_21-0-selection",
                                 "jimuFieldName": "ThumbnailURL",
                                 "isFromRepeatedDataSourceContext": true
                             }
@@ -5994,10 +5985,10 @@
             "id": "widget_927",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_3",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_3",
+                    "dataViewId": "selection",
                     "fields": [
                         "ThumbnailURL"
                     ]
@@ -6010,7 +6001,7 @@
             "version": "1.17.0",
             "label": "Counties tile commentary text",
             "config": {
-                "text": "<p style=\"text-align: left; line-height: 1.1;\"><span style=\"font-size: 1vw;\"><exp data-uniqueid=\"e74ad89a_961b_a38b_866a_5dd95ef70c66\" data-dsid=\"dataSource_21-0-dataView_3\" data-expression=\"%7B%22name%22%3A%22%7BCommentary%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BCommentary%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_3%22%2C%22jimuFieldName%22%3A%22Commentary%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿{Commentary}﻿</span>﻿</exp>&nbsp;</span></p>",
+                "text": "<p style=\"text-align: left; line-height: 1.1;\"><span style=\"font-size: 1vw;\"><exp data-uniqueid=\"e74ad89a_961b_a38b_866a_5dd95ef70c66\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BCommentary%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BCommentary%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Commentary%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿{Commentary}﻿</span>﻿</exp>&nbsp;</span></p>",
                 "style": {
                     "verticalAlign": "start",
                     "wrap": true,
@@ -6021,10 +6012,10 @@
             "id": "widget_928",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_3",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_3",
+                    "dataViewId": "selection",
                     "fields": [
                         "Commentary"
                     ]
@@ -6037,7 +6028,7 @@
             "version": "1.17.0",
             "label": "Counties tile header text",
             "config": {
-                "text": "<p style=\"line-height: 1.1;\"><strong style=\"font-size: 1.1vw;\"><exp data-uniqueid=\"9c6ebad4_c953_8628_d3c5_1ed6d73fbc98\" data-dsid=\"dataSource_21-0-dataView_3\" data-expression=\"%7B%22name%22%3A%22%7BHeadline%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BHeadline%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_3%22%2C%22jimuFieldName%22%3A%22Headline%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿{Headline}﻿</span>﻿</exp>&nbsp;</strong></p>",
+                "text": "<p style=\"line-height: 1.1;\"><strong style=\"font-size: 1.1vw;\"><exp data-uniqueid=\"9c6ebad4_c953_8628_d3c5_1ed6d73fbc98\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BHeadline%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BHeadline%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Headline%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿{Headline}﻿</span>﻿</exp>&nbsp;</strong></p>",
                 "style": {
                     "verticalAlign": "start",
                     "wrap": true
@@ -6055,10 +6046,10 @@
             "id": "widget_929",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_3",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_3",
+                    "dataViewId": "selection",
                     "fields": [
                         "Headline"
                     ]
@@ -6071,7 +6062,7 @@
             "version": "1.17.0",
             "label": "Counties tile source text",
             "config": {
-                "text": "<p style=\"line-height: 1.1;\"><strong style=\"font-size: 1vw; color: rgb(54, 80, 114);\"><exp data-uniqueid=\"7436b673_006e_87d1_b75a_96f138328330\" data-dsid=\"dataSource_21-0-dataView_3\" data-expression=\"%7B%22name%22%3A%22%7BContributor%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BContributor%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_3%22%2C%22jimuFieldName%22%3A%22Contributor%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">{Contributor}</span>﻿</exp></strong></p><p style=\"line-height: 1.1;\"><strong style=\"font-size: 1vw; color: rgb(54, 80, 114);\">(<exp data-uniqueid=\"e837926d_e9f2_b20d_3fb2_77baedc4a1b6\" data-dsid=\"dataSource_21-0-dataView_3\" data-expression=\"%7B%22name%22%3A%22%7BVintage%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BVintage%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_3%22%2C%22jimuFieldName%22%3A%22Vintage%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">{Vintage}</span>﻿</exp>&nbsp;updated <exp data-uniqueid=\"269fbe4a_39bf_d46a_aaf4_671e752af87e\" data-dsid=\"dataSource_21-0-dataView_3\" data-expression=\"%7B%22name%22%3A%22%7BUpdateInterval%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BUpdateInterval%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_3%22%2C%22jimuFieldName%22%3A%22UpdateInterval%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">{UpdateInterval}</span>﻿</exp>)</strong></p>",
+                "text": "<p style=\"line-height: 1.1;\"><strong style=\"font-size: 1vw; color: rgb(54, 80, 114);\"><exp data-uniqueid=\"7436b673_006e_87d1_b75a_96f138328330\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BContributor%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BContributor%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Contributor%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">{Contributor}</span>﻿</exp></strong></p><p style=\"line-height: 1.1;\"><strong style=\"font-size: 1vw; color: rgb(54, 80, 114);\">(<exp data-uniqueid=\"e837926d_e9f2_b20d_3fb2_77baedc4a1b6\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BVintage%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BVintage%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Vintage%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">{Vintage}</span>﻿</exp>&nbsp;updated <exp data-uniqueid=\"269fbe4a_39bf_d46a_aaf4_671e752af87e\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BUpdateInterval%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BUpdateInterval%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22UpdateInterval%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">{UpdateInterval}</span>﻿</exp>)</strong></p>",
                 "style": {
                     "verticalAlign": "start",
                     "wrap": true
@@ -6080,10 +6071,10 @@
             "id": "widget_930",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_3",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_3",
+                    "dataViewId": "selection",
                     "fields": [
                         "Contributor",
                         "Vintage",
@@ -6310,10 +6301,10 @@
             "id": "widget_1276",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_3",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_3",
+                    "dataViewId": "selection",
                     "fields": []
                 }
             ],
@@ -6633,17 +6624,17 @@
                         "normal": {
                             "icon": {
                                 "useTheme": false,
-                                "color": "#365072"
+                                "color": "#ffffff"
                             },
                             "bg": {
-                                "useTheme": true,
-                                "color": "var(--light)"
+                                "useTheme": false,
+                                "color": "#365072"
                             }
                         },
                         "hover": {
                             "bg": {
-                                "useTheme": true,
-                                "color": "var(--light)"
+                                "useTheme": false,
+                                "color": "var(--primary-400)"
                             }
                         }
                     },
@@ -22253,17 +22244,17 @@
                         "normal": {
                             "icon": {
                                 "useTheme": false,
-                                "color": "#365072"
+                                "color": "#ffffff"
                             },
                             "bg": {
-                                "useTheme": true,
-                                "color": "var(--light)"
+                                "useTheme": false,
+                                "color": "#365072"
                             }
                         },
                         "hover": {
                             "bg": {
-                                "useTheme": true,
-                                "color": "var(--light)"
+                                "useTheme": false,
+                                "color": "var(--primary-300)"
                             }
                         }
                     },
@@ -22492,7 +22483,18 @@
                 }
             ],
             "enableDataAction": false,
-            "outputDataSources": []
+            "outputDataSources": [],
+            "dataActions": {
+                "dataStatistics": {
+                    "enabled": false
+                },
+                "relatedData": {
+                    "enabled": false
+                },
+                "setFilter": {
+                    "enabled": false
+                }
+            }
         },
         "widget_4782": {
             "uri": "widgets/common/list/",
@@ -22630,7 +22632,19 @@
                 "noDataMessage": "",
                 "sortOpen": false,
                 "hidePageTotal": false,
-                "filterOpen": false
+                "filterOpen": false,
+                "sorts": [
+                    {
+                        "ruleOptionName": "Priority",
+                        "isEditOptionName": false,
+                        "rule": [
+                            {
+                                "jimuFieldName": "Priority",
+                                "order": "DESC"
+                            }
+                        ]
+                    }
+                ]
             },
             "id": "widget_4782",
             "layouts": {
@@ -22642,11 +22656,13 @@
             },
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_2",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_2",
-                    "fields": []
+                    "dataViewId": "selection",
+                    "fields": [
+                        "Priority"
+                    ]
                 }
             ],
             "enableDataAction": false,
@@ -22679,7 +22695,7 @@
                                 {
                                     "type": "FIELD",
                                     "exp": "{ThumbnailURL}",
-                                    "dataSourceId": "dataSource_21-0-dataView_2",
+                                    "dataSourceId": "dataSource_21-0-selection",
                                     "jimuFieldName": "ThumbnailURL",
                                     "isFromRepeatedDataSourceContext": true
                                 }
@@ -22701,7 +22717,7 @@
                             {
                                 "type": "FIELD",
                                 "exp": "{ThumbnailURL}",
-                                "dataSourceId": "dataSource_21-0-dataView_2",
+                                "dataSourceId": "dataSource_21-0-selection",
                                 "jimuFieldName": "ThumbnailURL",
                                 "isFromRepeatedDataSourceContext": true
                             }
@@ -22713,10 +22729,10 @@
             "id": "widget_4783",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_2",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_2",
+                    "dataViewId": "selection",
                     "fields": [
                         "ThumbnailURL"
                     ]
@@ -22729,7 +22745,7 @@
             "version": "1.17.0",
             "label": "Communities tile commentary text",
             "config": {
-                "text": "<p style=\"line-height: 1.1; text-align: left;\"><span style=\"font-size: 1vw;\"><exp data-uniqueid=\"a93539d6_8596_567e_37ce_807eeb99a9d9\" data-dsid=\"dataSource_21-0-dataView_2\" data-expression=\"%7B%22name%22%3A%22%7BCommentary%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BCommentary%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_2%22%2C%22jimuFieldName%22%3A%22Commentary%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿{Commentary}﻿</span>﻿</exp>&nbsp;</span></p>",
+                "text": "<p style=\"line-height: 1.1; text-align: left;\"><span style=\"font-size: 1vw;\"><exp data-uniqueid=\"a93539d6_8596_567e_37ce_807eeb99a9d9\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BCommentary%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BCommentary%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Commentary%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿{Commentary}﻿</span>﻿</exp>&nbsp;</span></p>",
                 "style": {
                     "verticalAlign": "start",
                     "wrap": true,
@@ -22740,10 +22756,10 @@
             "id": "widget_4784",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_2",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_2",
+                    "dataViewId": "selection",
                     "fields": [
                         "Commentary"
                     ]
@@ -22756,7 +22772,7 @@
             "version": "1.17.0",
             "label": "Communities tile headline",
             "config": {
-                "text": "<p style=\"line-height: 1.1;\"><strong style=\"font-size: 1.1vw;\"><exp data-uniqueid=\"96433c6b_13fe_b5e8_a25d_5020b5a0fd99\" data-dsid=\"dataSource_21-0-dataView_2\" data-expression=\"%7B%22name%22%3A%22%7BHeadline%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BHeadline%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_2%22%2C%22jimuFieldName%22%3A%22Headline%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿{Headline}﻿﻿</span>﻿</exp></strong></p>",
+                "text": "<p style=\"line-height: 1.1;\"><strong style=\"font-size: 1.1vw;\"><exp data-uniqueid=\"96433c6b_13fe_b5e8_a25d_5020b5a0fd99\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BHeadline%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BHeadline%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Headline%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿{Headline}﻿﻿</span>﻿</exp></strong></p>",
                 "style": {
                     "verticalAlign": "start",
                     "wrap": true
@@ -22774,10 +22790,10 @@
             "id": "widget_4785",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_2",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_2",
+                    "dataViewId": "selection",
                     "fields": [
                         "Headline"
                     ]
@@ -22790,7 +22806,7 @@
             "version": "1.17.0",
             "label": "Communities tile source text",
             "config": {
-                "text": "<p style=\"line-height: 1.1;\"><span style=\"font-size: 1vw;\"><exp data-uniqueid=\"e39c53a1_6f28_802f_6f57_47dd61c02073\" data-dsid=\"dataSource_21-0-dataView_2\" data-expression=\"%7B%22name%22%3A%22%7BContributor%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BContributor%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_2%22%2C%22jimuFieldName%22%3A%22Contributor%22%2C%22isFromRepeatedDataSourceContext%22%3Afalse%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿{Contributor}﻿</span>﻿</exp></span></p><p style=\"line-height: 1.1;\"><span style=\"font-size: 1vw; color: rgb(54, 80, 114);\">(<exp data-uniqueid=\"054aa913_de46_7f4b_29a5_6657e39faa7c\" data-dsid=\"dataSource_21-0-dataView_2\" data-expression=\"%7B%22name%22%3A%22%7BVintage%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BVintage%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_2%22%2C%22jimuFieldName%22%3A%22Vintage%22%2C%22isFromRepeatedDataSourceContext%22%3Afalse%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿{Vintage}﻿</span>﻿</exp>&nbsp;updated <exp data-uniqueid=\"e5f3617b_836b_3b42_d442_b2449bf76202\" data-dsid=\"dataSource_21-0-dataView_2\" data-expression=\"%7B%22name%22%3A%22%7BUpdateInterval%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BUpdateInterval%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_2%22%2C%22jimuFieldName%22%3A%22UpdateInterval%22%2C%22isFromRepeatedDataSourceContext%22%3Afalse%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿{UpdateInterval}﻿</span>﻿</exp>)</span></p>",
+                "text": "<p style=\"line-height: 1.1;\"><span style=\"font-size: 1vw;\"><exp data-uniqueid=\"e39c53a1_6f28_802f_6f57_47dd61c02073\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BContributor%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BContributor%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Contributor%22%2C%22isFromRepeatedDataSourceContext%22%3Afalse%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿{Contributor}﻿</span>﻿</exp></span></p><p style=\"line-height: 1.1;\"><span style=\"font-size: 1vw; color: rgb(54, 80, 114);\">(<exp data-uniqueid=\"054aa913_de46_7f4b_29a5_6657e39faa7c\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BVintage%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BVintage%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Vintage%22%2C%22isFromRepeatedDataSourceContext%22%3Afalse%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿{Vintage}﻿</span>﻿</exp>&nbsp;updated <exp data-uniqueid=\"e5f3617b_836b_3b42_d442_b2449bf76202\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BUpdateInterval%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BUpdateInterval%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22UpdateInterval%22%2C%22isFromRepeatedDataSourceContext%22%3Afalse%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿{UpdateInterval}﻿</span>﻿</exp>)</span></p>",
                 "style": {
                     "verticalAlign": "start",
                     "wrap": true,
@@ -22800,10 +22816,10 @@
             "id": "widget_4786",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_2",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_2",
+                    "dataViewId": "selection",
                     "fields": [
                         "Contributor",
                         "Vintage",
@@ -22891,10 +22907,10 @@
             "id": "widget_4787",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_2",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_2",
+                    "dataViewId": "selection",
                     "fields": []
                 }
             ],
@@ -23409,10 +23425,10 @@
             },
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_1",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_1",
+                    "dataViewId": "selection",
                     "fields": []
                 }
             ],
@@ -23446,7 +23462,7 @@
                                 {
                                     "type": "FIELD",
                                     "exp": "{ThumbnailURL}",
-                                    "dataSourceId": "dataSource_21-0-dataView_1",
+                                    "dataSourceId": "dataSource_21-0-selection",
                                     "jimuFieldName": "ThumbnailURL",
                                     "isFromRepeatedDataSourceContext": true
                                 }
@@ -23468,7 +23484,7 @@
                             {
                                 "type": "FIELD",
                                 "exp": "{ThumbnailURL}",
-                                "dataSourceId": "dataSource_21-0-dataView_1",
+                                "dataSourceId": "dataSource_21-0-selection",
                                 "jimuFieldName": "ThumbnailURL",
                                 "isFromRepeatedDataSourceContext": true
                             }
@@ -23480,10 +23496,10 @@
             "id": "widget_5032",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_1",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_1",
+                    "dataViewId": "selection",
                     "fields": [
                         "ThumbnailURL"
                     ]
@@ -23496,7 +23512,7 @@
             "version": "1.17.0",
             "label": "Region tile commentary text",
             "config": {
-                "text": "<p style=\"line-height: 1.1; text-align: left;\"><span style=\"font-size: 15px;\"><exp data-uniqueid=\"5263c019_3fbe_80ee_f4e7_92b2db81f8e0\" data-dsid=\"dataSource_21-0-dataView_1\" data-expression=\"%7B%22name%22%3A%22%7BCommentary%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BCommentary%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_1%22%2C%22jimuFieldName%22%3A%22Commentary%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿{Commentary}﻿﻿</span>﻿</exp>&nbsp;&nbsp;</span></p>",
+                "text": "<p style=\"line-height: 1.1; text-align: left;\"><span style=\"font-size: 15px;\"><exp data-uniqueid=\"5263c019_3fbe_80ee_f4e7_92b2db81f8e0\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BCommentary%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BCommentary%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Commentary%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿{Commentary}﻿﻿</span>﻿</exp>&nbsp;&nbsp;</span></p>",
                 "style": {
                     "verticalAlign": "start",
                     "wrap": true,
@@ -23507,10 +23523,10 @@
             "id": "widget_5033",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_1",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_1",
+                    "dataViewId": "selection",
                     "fields": [
                         "Commentary"
                     ]
@@ -23523,7 +23539,7 @@
             "version": "1.17.0",
             "label": "Region tile headline",
             "config": {
-                "text": "<p style=\"line-height: 1.1;\"><strong style=\"font-size: 16px;\"><exp data-uniqueid=\"cbcaddf9_ce5a_a81a_76ff_727428ac2439\" data-dsid=\"dataSource_21-0-dataView_1\" data-expression=\"%7B%22name%22%3A%22%7BHeadline%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BHeadline%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_1%22%2C%22jimuFieldName%22%3A%22Headline%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿{Headline}﻿﻿﻿﻿﻿</span>﻿</exp></strong></p>",
+                "text": "<p style=\"line-height: 1.1;\"><strong style=\"font-size: 16px;\"><exp data-uniqueid=\"cbcaddf9_ce5a_a81a_76ff_727428ac2439\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BHeadline%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BHeadline%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Headline%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿{Headline}﻿﻿﻿﻿﻿</span>﻿</exp></strong></p>",
                 "style": {
                     "verticalAlign": "start",
                     "wrap": true
@@ -23541,10 +23557,10 @@
             "id": "widget_5034",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_1",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_1",
+                    "dataViewId": "selection",
                     "fields": [
                         "Headline"
                     ]
@@ -23557,7 +23573,7 @@
             "version": "1.17.0",
             "label": "Region tile source text",
             "config": {
-                "text": "<p style=\"line-height: 1.1;\"><strong style=\"color: rgb(54, 80, 114); font-size: 15px;\"><exp data-uniqueid=\"13a0544d_3743_f5fd_c071_d21e8533b18e\" data-dsid=\"dataSource_21-0-dataView_1\" data-expression=\"%7B%22name%22%3A%22%7BContributor%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BContributor%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_1%22%2C%22jimuFieldName%22%3A%22Contributor%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿{Contributor}﻿﻿﻿﻿﻿﻿</span>﻿</exp></strong></p><p style=\"line-height: 1.1;\"><strong style=\"color: rgb(54, 80, 114); font-size: 15px;\">(<exp data-uniqueid=\"e772be12_f612_c46f_591b_5f3f3feaee95\" data-dsid=\"dataSource_21-0-dataView_1\" data-expression=\"%7B%22name%22%3A%22%7BVintage%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BVintage%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_1%22%2C%22jimuFieldName%22%3A%22Vintage%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿{Vintage}﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp>&nbsp;updated <exp data-uniqueid=\"a5381e6d_db1a_7454_9131_d44c6a0a6a9d\" data-dsid=\"dataSource_21-0-dataView_1\" data-expression=\"%7B%22name%22%3A%22%7BUpdateInterval%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BUpdateInterval%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_1%22%2C%22jimuFieldName%22%3A%22UpdateInterval%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿{UpdateInterval}﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp>)</strong></p>",
+                "text": "<p style=\"line-height: 1.1;\"><strong style=\"color: rgb(54, 80, 114); font-size: 15px;\"><exp data-uniqueid=\"13a0544d_3743_f5fd_c071_d21e8533b18e\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BContributor%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BContributor%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Contributor%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿{Contributor}﻿﻿﻿﻿﻿﻿</span>﻿</exp></strong></p><p style=\"line-height: 1.1;\"><strong style=\"color: rgb(54, 80, 114); font-size: 15px;\">(<exp data-uniqueid=\"e772be12_f612_c46f_591b_5f3f3feaee95\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BVintage%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BVintage%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Vintage%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿{Vintage}﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp>&nbsp;updated <exp data-uniqueid=\"a5381e6d_db1a_7454_9131_d44c6a0a6a9d\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BUpdateInterval%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BUpdateInterval%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22UpdateInterval%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿{UpdateInterval}﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp>)</strong></p>",
                 "style": {
                     "verticalAlign": "start",
                     "wrap": true
@@ -23566,10 +23582,10 @@
             "id": "widget_5035",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_1",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_1",
+                    "dataViewId": "selection",
                     "fields": [
                         "Contributor",
                         "Vintage",
@@ -23657,10 +23673,10 @@
             "id": "widget_5036",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_1",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_1",
+                    "dataViewId": "selection",
                     "fields": []
                 }
             ],
@@ -23732,60 +23748,7 @@
             "config": {
                 "functionConfig": {
                     "linkParam": {
-                        "linkType": "WEB_ADDRESS",
-                        "openType": "_self",
-                        "expression": {
-                            "name": "https://experience.arcgis.com/experience/6386adc86d3b46b380187e49f0a617de/page/Counties/?data_filter=dataSource_21-0:GeoName%3D%27",
-                            "parts": [
-                                {
-                                    "type": "STRING",
-                                    "exp": "\"https://experience.arcgis.com/experience/6386adc86d3b46b380187e49f0a617de/page/Counties/?data_filter=dataSource_21-0:GeoName%3D%27\""
-                                },
-                                {
-                                    "type": "OPERATOR",
-                                    "exp": "+"
-                                },
-                                {
-                                    "type": "FIELD",
-                                    "exp": "{GeoName}",
-                                    "dataSourceId": "dataSource_20-0-dataView_2",
-                                    "jimuFieldName": "GeoName",
-                                    "isFromRepeatedDataSourceContext": true
-                                },
-                                {
-                                    "type": "OPERATOR",
-                                    "exp": "+"
-                                },
-                                {
-                                    "type": "STRING",
-                                    "exp": "\"%27#data_s=where%3AdataSource_20-0%3AGeoName%3D%27\""
-                                },
-                                {
-                                    "type": "OPERATOR",
-                                    "exp": "+"
-                                },
-                                {
-                                    "type": "OPERATOR",
-                                    "exp": " "
-                                },
-                                {
-                                    "type": "FIELD",
-                                    "exp": "{GeoName}",
-                                    "dataSourceId": "dataSource_20-0-dataView_2",
-                                    "jimuFieldName": "GeoName",
-                                    "isFromRepeatedDataSourceContext": true
-                                },
-                                {
-                                    "type": "OPERATOR",
-                                    "exp": "+"
-                                },
-                                {
-                                    "type": "STRING",
-                                    "exp": "\"%27\""
-                                }
-                            ]
-                        },
-                        "value": ""
+                        "linkType": "NONE"
                     },
                     "textExpression": {
                         "name": "{GeoName}",
@@ -23919,56 +23882,7 @@
                     "toolTip": "",
                     "text": "",
                     "linkParam": {
-                        "linkType": "WEB_ADDRESS",
-                        "openType": "_self",
-                        "value": "",
-                        "expression": {
-                            "name": "https://experience.arcgis.com/experience/6386adc86d3b46b380187e49f0a617de/page/Community/?data_filter=dataSource_21-0:GeoName%3D%27",
-                            "parts": [
-                                {
-                                    "type": "STRING",
-                                    "exp": "\"https://experience.arcgis.com/experience/6386adc86d3b46b380187e49f0a617de/page/Communities/?data_filter=dataSource_21-0:GeoName%3D%27\""
-                                },
-                                {
-                                    "type": "OPERATOR",
-                                    "exp": "+"
-                                },
-                                {
-                                    "type": "FIELD",
-                                    "exp": "{GeoName}",
-                                    "dataSourceId": "dataSource_20-0-dataView_1",
-                                    "jimuFieldName": "GeoName",
-                                    "isFromRepeatedDataSourceContext": true
-                                },
-                                {
-                                    "type": "OPERATOR",
-                                    "exp": "+"
-                                },
-                                {
-                                    "type": "STRING",
-                                    "exp": "\"%27#data_s=where%3AdataSource_20-0%3AGeoName%3D%27\""
-                                },
-                                {
-                                    "type": "OPERATOR",
-                                    "exp": "+"
-                                },
-                                {
-                                    "type": "FIELD",
-                                    "exp": "{GeoName}",
-                                    "dataSourceId": "dataSource_20-0-dataView_1",
-                                    "jimuFieldName": "GeoName",
-                                    "isFromRepeatedDataSourceContext": true
-                                },
-                                {
-                                    "type": "OPERATOR",
-                                    "exp": "+"
-                                },
-                                {
-                                    "type": "STRING",
-                                    "exp": "\"%27\""
-                                }
-                            ]
-                        }
+                        "linkType": "NONE"
                     },
                     "textExpression": {
                         "name": "{GeoName}",
@@ -24347,7 +24261,7 @@
                                 {
                                     "type": "FIELD",
                                     "exp": "{DataProductURL}",
-                                    "dataSourceId": "dataSource_21-0-dataView_1",
+                                    "dataSourceId": "dataSource_21-0-selection",
                                     "jimuFieldName": "DataProductURL",
                                     "isFromRepeatedDataSourceContext": true
                                 }
@@ -24414,10 +24328,10 @@
             "id": "widget_5168",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_1",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_1",
+                    "dataViewId": "selection",
                     "fields": [
                         "DataProductURL"
                     ]
@@ -24495,10 +24409,10 @@
             "id": "widget_5169",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_1",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_1",
+                    "dataViewId": "selection",
                     "fields": []
                 }
             ],
@@ -24520,7 +24434,7 @@
                                 {
                                     "type": "FIELD",
                                     "exp": "{TechDetailsURL}",
-                                    "dataSourceId": "dataSource_21-0-dataView_1",
+                                    "dataSourceId": "dataSource_21-0-selection",
                                     "jimuFieldName": "TechDetailsURL",
                                     "isFromRepeatedDataSourceContext": true
                                 }
@@ -24588,10 +24502,10 @@
             "id": "widget_5170",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_1",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_1",
+                    "dataViewId": "selection",
                     "fields": [
                         "TechDetailsURL"
                     ]
@@ -25234,7 +25148,7 @@
                                 {
                                     "type": "FIELD",
                                     "exp": "{DataProductURL}",
-                                    "dataSourceId": "dataSource_21-0-dataView_3",
+                                    "dataSourceId": "dataSource_21-0-selection",
                                     "jimuFieldName": "DataProductURL",
                                     "isFromRepeatedDataSourceContext": true
                                 }
@@ -25283,10 +25197,10 @@
             "id": "widget_5179",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_3",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_3",
+                    "dataViewId": "selection",
                     "fields": [
                         "DataProductURL"
                     ]
@@ -25364,10 +25278,10 @@
             "id": "widget_5180",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_3",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_3",
+                    "dataViewId": "selection",
                     "fields": []
                 }
             ],
@@ -25408,7 +25322,7 @@
                                 {
                                     "type": "FIELD",
                                     "exp": "{TechDetailsURL}",
-                                    "dataSourceId": "dataSource_21-0-dataView_3",
+                                    "dataSourceId": "dataSource_21-0-selection",
                                     "jimuFieldName": "TechDetailsURL",
                                     "isFromRepeatedDataSourceContext": true
                                 }
@@ -25457,10 +25371,10 @@
             "id": "widget_5181",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_3",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_3",
+                    "dataViewId": "selection",
                     "fields": [
                         "TechDetailsURL"
                     ]
@@ -26244,7 +26158,7 @@
                                 {
                                     "type": "FIELD",
                                     "exp": "{DataProductURL}",
-                                    "dataSourceId": "dataSource_21-0-dataView_2",
+                                    "dataSourceId": "dataSource_21-0-selection",
                                     "jimuFieldName": "DataProductURL",
                                     "isFromRepeatedDataSourceContext": true
                                 }
@@ -26292,10 +26206,10 @@
             "id": "widget_5306",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_2",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_2",
+                    "dataViewId": "selection",
                     "fields": [
                         "DataProductURL"
                     ]
@@ -26372,10 +26286,10 @@
             "id": "widget_5307",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_2",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_2",
+                    "dataViewId": "selection",
                     "fields": []
                 }
             ],
@@ -26416,7 +26330,7 @@
                                 {
                                     "type": "FIELD",
                                     "exp": "{TechDetailsURL}",
-                                    "dataSourceId": "dataSource_21-0-dataView_2",
+                                    "dataSourceId": "dataSource_21-0-selection",
                                     "jimuFieldName": "TechDetailsURL",
                                     "isFromRepeatedDataSourceContext": true
                                 }
@@ -26464,10 +26378,10 @@
             "id": "widget_5308",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_2",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_2",
+                    "dataViewId": "selection",
                     "fields": [
                         "TechDetailsURL"
                     ]
@@ -26480,7 +26394,7 @@
             "version": "1.17.0",
             "label": "Region tile text",
             "config": {
-                "text": "<p style=\"line-height: 1.1;\"><strong style=\"font-size: 15px; color: rgb(54, 80, 114);\"><exp data-uniqueid=\"13a0544d_3743_f5fd_c071_d21e8533b18e\" data-dsid=\"dataSource_21-0-dataView_1\" data-expression=\"%7B%22name%22%3A%22%7BContributor%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BContributor%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_1%22%2C%22jimuFieldName%22%3A%22Contributor%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿{Contributor}﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp></strong></p><p style=\"line-height: 1.1;\"><strong style=\"font-size: 15px; color: rgb(54, 80, 114);\">(<exp data-uniqueid=\"e772be12_f612_c46f_591b_5f3f3feaee95\" data-dsid=\"dataSource_21-0-dataView_1\" data-expression=\"%7B%22name%22%3A%22%7BVintage%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BVintage%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_1%22%2C%22jimuFieldName%22%3A%22Vintage%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿{Vintage}﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp>&nbsp;updated <exp data-uniqueid=\"a5381e6d_db1a_7454_9131_d44c6a0a6a9d\" data-dsid=\"dataSource_21-0-dataView_1\" data-expression=\"%7B%22name%22%3A%22%7BUpdateInterval%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BUpdateInterval%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_1%22%2C%22jimuFieldName%22%3A%22UpdateInterval%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿{UpdateInterval}﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp>)</strong></p><p style=\"line-height: 1.1;\"><br></p><p style=\"line-height: 1.1;\"><strong style=\"font-size: 16px;\"><exp data-uniqueid=\"cbcaddf9_ce5a_a81a_76ff_727428ac2439\" data-dsid=\"dataSource_21-0-dataView_1\" data-expression=\"%7B%22name%22%3A%22%7BHeadline%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BHeadline%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_1%22%2C%22jimuFieldName%22%3A%22Headline%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿{Headline}﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp></strong></p><p style=\"line-height: 1.1;\"><br></p><p style=\"line-height: 1.1;\"><strong style=\"font-size: 15px; color: rgb(54, 80, 114);\">﻿</strong><span style=\"font-size: 15px;\"><exp data-uniqueid=\"5263c019_3fbe_80ee_f4e7_92b2db81f8e0\" data-dsid=\"dataSource_21-0-dataView_1\" data-expression=\"%7B%22name%22%3A%22%7BCommentary%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BCommentary%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_1%22%2C%22jimuFieldName%22%3A%22Commentary%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿{Commentary}﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp></span></p>",
+                "text": "<p style=\"line-height: 1.1;\"><strong style=\"font-size: 15px; color: rgb(54, 80, 114);\"><exp data-uniqueid=\"13a0544d_3743_f5fd_c071_d21e8533b18e\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BContributor%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BContributor%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Contributor%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿{Contributor}﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp></strong></p><p style=\"line-height: 1.1;\"><strong style=\"font-size: 15px; color: rgb(54, 80, 114);\">(<exp data-uniqueid=\"e772be12_f612_c46f_591b_5f3f3feaee95\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BVintage%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BVintage%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Vintage%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿{Vintage}﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp>&nbsp;updated <exp data-uniqueid=\"a5381e6d_db1a_7454_9131_d44c6a0a6a9d\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BUpdateInterval%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BUpdateInterval%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22UpdateInterval%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿{UpdateInterval}﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp>)</strong></p><p style=\"line-height: 1.1;\"><br></p><p style=\"line-height: 1.1;\"><strong style=\"font-size: 16px;\"><exp data-uniqueid=\"cbcaddf9_ce5a_a81a_76ff_727428ac2439\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BHeadline%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BHeadline%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Headline%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿{Headline}﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp></strong></p><p style=\"line-height: 1.1;\"><br></p><p style=\"line-height: 1.1;\"><strong style=\"font-size: 15px; color: rgb(54, 80, 114);\">﻿</strong><span style=\"font-size: 15px;\"><exp data-uniqueid=\"5263c019_3fbe_80ee_f4e7_92b2db81f8e0\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BCommentary%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BCommentary%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Commentary%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿{Commentary}﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp></span></p>",
                 "style": {
                     "verticalAlign": "start",
                     "wrap": true
@@ -26489,10 +26403,10 @@
             "id": "widget_5309",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_1",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_1",
+                    "dataViewId": "selection",
                     "fields": [
                         "Contributor",
                         "Vintage",
@@ -26515,7 +26429,7 @@
             "version": "1.17.0",
             "label": "Counties tile text",
             "config": {
-                "text": "<p style=\"line-height: 1.1;\"><strong style=\"font-size: 15px; color: rgb(54, 80, 114);\"><exp data-uniqueid=\"7436b673_006e_87d1_b75a_96f138328330\" data-dsid=\"dataSource_21-0-dataView_3\" data-expression=\"%7B%22name%22%3A%22%7BContributor%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BContributor%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_3%22%2C%22jimuFieldName%22%3A%22Contributor%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿{Contributor}﻿﻿﻿﻿﻿﻿</span>﻿</exp></strong></p><p style=\"line-height: 1.1;\"><strong style=\"font-size: 15px; color: rgb(54, 80, 114);\">(<exp data-uniqueid=\"e837926d_e9f2_b20d_3fb2_77baedc4a1b6\" data-dsid=\"dataSource_21-0-dataView_3\" data-expression=\"%7B%22name%22%3A%22%7BVintage%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BVintage%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_3%22%2C%22jimuFieldName%22%3A%22Vintage%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿{Vintage}﻿﻿﻿﻿﻿﻿</span>﻿</exp>&nbsp;updated <exp data-uniqueid=\"269fbe4a_39bf_d46a_aaf4_671e752af87e\" data-dsid=\"dataSource_21-0-dataView_3\" data-expression=\"%7B%22name%22%3A%22%7BUpdateInterval%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BUpdateInterval%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_3%22%2C%22jimuFieldName%22%3A%22UpdateInterval%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿{UpdateInterval}﻿﻿﻿﻿﻿﻿</span>﻿</exp>)</strong></p><p style=\"line-height: 1.1;\"><br></p><p style=\"line-height: 1.1;\"><strong style=\"font-size: 15px; color: rgb(54, 80, 114);\">﻿</strong><strong style=\"font-size: 16px;\"><exp data-uniqueid=\"9c6ebad4_c953_8628_d3c5_1ed6d73fbc98\" data-dsid=\"dataSource_21-0-dataView_3\" data-expression=\"%7B%22name%22%3A%22%7BHeadline%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BHeadline%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_3%22%2C%22jimuFieldName%22%3A%22Headline%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿﻿{Headline}﻿﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp></strong></p><p style=\"line-height: 1.1;\"><br></p><p style=\"line-height: 1.1;\"><strong style=\"font-size: 15px;\">﻿</strong><span style=\"font-size: 15px;\"><exp data-uniqueid=\"e74ad89a_961b_a38b_866a_5dd95ef70c66\" data-dsid=\"dataSource_21-0-dataView_3\" data-expression=\"%7B%22name%22%3A%22%7BCommentary%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BCommentary%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_3%22%2C%22jimuFieldName%22%3A%22Commentary%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿﻿{Commentary}﻿﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp></span></p>",
+                "text": "<p style=\"line-height: 1.1;\"><strong style=\"font-size: 15px; color: rgb(54, 80, 114);\"><exp data-uniqueid=\"7436b673_006e_87d1_b75a_96f138328330\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BContributor%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BContributor%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Contributor%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿{Contributor}﻿﻿﻿﻿﻿﻿</span>﻿</exp></strong></p><p style=\"line-height: 1.1;\"><strong style=\"font-size: 15px; color: rgb(54, 80, 114);\">(<exp data-uniqueid=\"e837926d_e9f2_b20d_3fb2_77baedc4a1b6\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BVintage%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BVintage%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Vintage%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿{Vintage}﻿﻿﻿﻿﻿﻿</span>﻿</exp>&nbsp;updated <exp data-uniqueid=\"269fbe4a_39bf_d46a_aaf4_671e752af87e\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BUpdateInterval%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BUpdateInterval%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22UpdateInterval%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿{UpdateInterval}﻿﻿﻿﻿﻿﻿</span>﻿</exp>)</strong></p><p style=\"line-height: 1.1;\"><br></p><p style=\"line-height: 1.1;\"><strong style=\"font-size: 15px; color: rgb(54, 80, 114);\">﻿</strong><strong style=\"font-size: 16px;\"><exp data-uniqueid=\"9c6ebad4_c953_8628_d3c5_1ed6d73fbc98\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BHeadline%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BHeadline%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Headline%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿﻿{Headline}﻿﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp></strong></p><p style=\"line-height: 1.1;\"><br></p><p style=\"line-height: 1.1;\"><strong style=\"font-size: 15px;\">﻿</strong><span style=\"font-size: 15px;\"><exp data-uniqueid=\"e74ad89a_961b_a38b_866a_5dd95ef70c66\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BCommentary%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BCommentary%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Commentary%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿﻿﻿﻿{Commentary}﻿﻿﻿﻿﻿﻿﻿﻿</span>﻿</exp></span></p>",
                 "style": {
                     "verticalAlign": "start",
                     "wrap": true
@@ -26524,10 +26438,10 @@
             "id": "widget_5317",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_3",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_3",
+                    "dataViewId": "selection",
                     "fields": [
                         "Contributor",
                         "Vintage",
@@ -26544,7 +26458,7 @@
             "version": "1.17.0",
             "label": "Communities tile text",
             "config": {
-                "text": "<p style=\"line-height: 1.1;\"><span style=\"font-size: 15px;\"><exp data-uniqueid=\"e39c53a1_6f28_802f_6f57_47dd61c02073\" data-dsid=\"dataSource_21-0-dataView_2\" data-expression=\"%7B%22name%22%3A%22%7BContributor%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BContributor%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_2%22%2C%22jimuFieldName%22%3A%22Contributor%22%2C%22isFromRepeatedDataSourceContext%22%3Afalse%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿{Contributor}﻿﻿﻿﻿﻿</span>﻿</exp></span></p><p style=\"line-height: 1.1;\"><span style=\"color: rgb(54, 80, 114); font-size: 15px;\">(<exp data-uniqueid=\"054aa913_de46_7f4b_29a5_6657e39faa7c\" data-dsid=\"dataSource_21-0-dataView_2\" data-expression=\"%7B%22name%22%3A%22%7BVintage%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BVintage%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_2%22%2C%22jimuFieldName%22%3A%22Vintage%22%2C%22isFromRepeatedDataSourceContext%22%3Afalse%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿{Vintage}﻿﻿﻿﻿﻿</span>﻿</exp>&nbsp;updated <exp data-uniqueid=\"e5f3617b_836b_3b42_d442_b2449bf76202\" data-dsid=\"dataSource_21-0-dataView_2\" data-expression=\"%7B%22name%22%3A%22%7BUpdateInterval%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BUpdateInterval%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_2%22%2C%22jimuFieldName%22%3A%22UpdateInterval%22%2C%22isFromRepeatedDataSourceContext%22%3Afalse%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿{UpdateInterval}﻿﻿﻿﻿﻿</span>﻿</exp>)</span></p><p style=\"line-height: 1.1;\"><br></p><p style=\"line-height: 1.1;\"><span style=\"color: rgb(0, 0, 0); font-size: 15px;\">﻿</span><strong style=\"font-size: 16px; color: rgb(0, 0, 0);\"><exp data-uniqueid=\"96433c6b_13fe_b5e8_a25d_5020b5a0fd99\" data-dsid=\"dataSource_21-0-dataView_2\" data-expression=\"%7B%22name%22%3A%22%7BHeadline%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BHeadline%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_2%22%2C%22jimuFieldName%22%3A%22Headline%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿{Headline}﻿﻿﻿﻿﻿</span>﻿</exp></strong></p><p style=\"line-height: 1.1;\"><br></p><p style=\"line-height: 1.1;\"><span style=\"font-size: 15px; color: rgb(0, 0, 0);\"><exp data-uniqueid=\"0dd27021_d001_f260_1414_39bc1bbf845c\" data-dsid=\"dataSource_21-0-dataView_2\" data-expression=\"%7B%22name%22%3A%22%7BCommentary%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BCommentary%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-dataView_2%22%2C%22jimuFieldName%22%3A%22Commentary%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿{Commentary}﻿</span>﻿</exp>&nbsp;</span></p>",
+                "text": "<p style=\"line-height: 1.1;\"><span style=\"font-size: 15px;\"><exp data-uniqueid=\"e39c53a1_6f28_802f_6f57_47dd61c02073\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BContributor%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BContributor%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Contributor%22%2C%22isFromRepeatedDataSourceContext%22%3Afalse%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿{Contributor}﻿﻿﻿﻿﻿</span>﻿</exp></span></p><p style=\"line-height: 1.1;\"><span style=\"color: rgb(54, 80, 114); font-size: 15px;\">(<exp data-uniqueid=\"054aa913_de46_7f4b_29a5_6657e39faa7c\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BVintage%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BVintage%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Vintage%22%2C%22isFromRepeatedDataSourceContext%22%3Afalse%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿{Vintage}﻿﻿﻿﻿﻿</span>﻿</exp>&nbsp;updated <exp data-uniqueid=\"e5f3617b_836b_3b42_d442_b2449bf76202\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BUpdateInterval%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BUpdateInterval%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22UpdateInterval%22%2C%22isFromRepeatedDataSourceContext%22%3Afalse%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿{UpdateInterval}﻿﻿﻿﻿﻿</span>﻿</exp>)</span></p><p style=\"line-height: 1.1;\"><br></p><p style=\"line-height: 1.1;\"><span style=\"color: rgb(0, 0, 0); font-size: 15px;\">﻿</span><strong style=\"font-size: 16px; color: rgb(0, 0, 0);\"><exp data-uniqueid=\"96433c6b_13fe_b5e8_a25d_5020b5a0fd99\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BHeadline%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BHeadline%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Headline%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿﻿﻿﻿﻿{Headline}﻿﻿﻿﻿﻿</span>﻿</exp></strong></p><p style=\"line-height: 1.1;\"><br></p><p style=\"line-height: 1.1;\"><span style=\"font-size: 15px; color: rgb(0, 0, 0);\"><exp data-uniqueid=\"0dd27021_d001_f260_1414_39bc1bbf845c\" data-dsid=\"dataSource_21-0-selection\" data-expression=\"%7B%22name%22%3A%22%7BCommentary%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BCommentary%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22Commentary%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">﻿{Commentary}﻿</span>﻿</exp>&nbsp;</span></p>",
                 "style": {
                     "verticalAlign": "start",
                     "wrap": true,
@@ -26554,10 +26468,10 @@
             "id": "widget_5318",
             "useDataSources": [
                 {
-                    "dataSourceId": "dataSource_21-0-dataView_2",
+                    "dataSourceId": "dataSource_21-0-selection",
                     "mainDataSourceId": "dataSource_21-0",
                     "rootDataSourceId": "dataSource_21",
-                    "dataViewId": "dataView_2",
+                    "dataViewId": "selection",
                     "fields": [
                         "Contributor",
                         "Vintage",
@@ -26735,7 +26649,7 @@
             "label": "Header column",
             "config": {
                 "space": {
-                    "distance": 0,
+                    "distance": 5,
                     "unit": "px"
                 },
                 "style": {
@@ -26966,214 +26880,6 @@
             ],
             "useDataSourcesEnabled": true
         },
-        "widget_5415": {
-            "uri": "widgets/common/search/",
-            "version": "1.17.0",
-            "offPanel": true,
-            "label": "Header search widget",
-            "config": {
-                "searchResultView": "Result_Panel",
-                "arrangementStyle": "Style1",
-                "searchResultStyle": "Classic",
-                "maxSuggestions": 6,
-                "recentSearchesMaxNumber": 6,
-                "resultMaxNumber": 6,
-                "enableFiltering": true,
-                "sourceType": "CustomSearchSources",
-                "datasourceConfig": [
-                    {
-                        "configId": "config_0",
-                        "icon": {
-                            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 16 16\"><path fill=\"#000\" fill-rule=\"evenodd\" d=\"M8.027 0A8 8 0 1 1 0 8a8 8 0 0 1 8.027-8m-2.07 1.303A7 7 0 0 0 2.256 4h1.6a8.3 8.3 0 0 1 2.103-2.697M3.453 5H1.674a7 7 0 0 0-.656 2.5H3.01q.06-1.336.441-2.5m.56 2.5a8.1 8.1 0 0 1 .5-2.5H7.5v2.5zm-1.001 1H1.018c.062.89.291 1.733.656 2.5h1.778a9.3 9.3 0 0 1-.441-2.5M4.512 11a8.1 8.1 0 0 1-.5-2.5H7.5V11zm-.657 1h-1.6a7 7 0 0 0 3.702 2.697A8.3 8.3 0 0 1 3.855 12M7.5 14.61V12H4.985q.869 1.516 2.515 2.61M7.5 4V1.39Q5.854 2.484 4.985 4zm2.543 10.697A7 7 0 0 0 13.745 12h-1.6a8.3 8.3 0 0 1-2.102 2.697M12.548 11h1.778c.365-.767.594-1.61.656-2.5H12.99a9.3 9.3 0 0 1-.441 2.5m-.56-2.5a8.1 8.1 0 0 1-.5 2.5H8.5V8.5zm1.001-1h1.993a7 7 0 0 0-.656-2.5h-1.778q.381 1.164.441 2.5M11.488 5q.434 1.146.5 2.5H8.5V5zm.657-1h1.6a7 7 0 0 0-3.703-2.697Q11.408 2.473 12.145 4M8.5 1.39Q10.146 2.484 11.015 4H8.5zM8.5 12h2.515q-.869 1.516-2.515 2.61z\" clip-rule=\"evenodd\"></path></svg>",
-                            "properties": {
-                                "filename": "DataSceneOutlined",
-                                "color": "var(--ref-palette-neutral-1100)",
-                                "originalName": "outlined/gis/data-scene.svg",
-                                "path": [
-                                    "gis",
-                                    "DataSceneOutlined"
-                                ],
-                                "isUploaded": false,
-                                "inlineSvg": true
-                            }
-                        },
-                        "label": "Geographies",
-                        "displayLabel": true,
-                        "useDataSource": {
-                            "dataSourceId": "dataSource_20-0",
-                            "mainDataSourceId": "dataSource_20-0",
-                            "rootDataSourceId": "dataSource_20",
-                            "fields": [
-                                "GeoName"
-                            ]
-                        },
-                        "displayFields": [
-                            {
-                                "jimuName": "GeoName",
-                                "name": "GeoName",
-                                "type": "STRING",
-                                "esriType": "esriFieldTypeString",
-                                "alias": "GeoName",
-                                "format": null
-                            }
-                        ],
-                        "searchFields": [
-                            {
-                                "jimuName": "GeoName",
-                                "name": "GeoName",
-                                "type": "STRING",
-                                "esriType": "esriFieldTypeString",
-                                "alias": "GeoName",
-                                "format": null
-                            }
-                        ],
-                        "hint": "",
-                        "searchServiceType": "FeatureService",
-                        "searchExact": false,
-                        "searchInCurrentMapExtent": false
-                    },
-                    {
-                        "configId": "config_1",
-                        "icon": {
-                            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 16 16\"><path fill=\"#000\" d=\"M1.102 12.833H0L4.268 3h.976l4.24 9.833H8.368L7.28 10.25H2.176zm1.45-3.5h4.352L4.728 4.111zM14.996 8.639q0-.847-.447-1.264-.446-.417-1.297-.417-.586 0-1.087.209a2.6 2.6 0 0 0-.851.555l-.53-.625q.405-.402 1.06-.666a4.1 4.1 0 0 1 1.506-.264q.53 0 .99.152.46.14.81.431.348.292.543.736t.195 1.042v2.847q0 .376.028.778.029.402.084.68h-.85a7 7 0 0 1-.07-.514 5 5 0 0 1-.028-.541h-.028q-.447.653-1.018.944-.558.278-1.353.278-.377 0-.781-.111a2.2 2.2 0 0 1-.726-.333 2.05 2.05 0 0 1-.544-.612q-.209-.375-.209-.916 0-.75.377-1.18.39-.446 1.032-.654.642-.222 1.464-.277.837-.07 1.73-.07zm-.28.944q-.585 0-1.185.056-.585.041-1.074.194a2 2 0 0 0-.78.417q-.307.277-.307.736 0 .348.125.583.14.236.363.39.223.138.488.208.279.055.558.055.502 0 .892-.166.391-.18.656-.473.265-.305.404-.694.14-.389.14-.82v-.486z\"></path></svg>",
-                            "properties": {
-                                "filename": "UppercaseLowercaseOutlined",
-                                "color": "var(--ref-palette-neutral-1100)",
-                                "originalName": "outlined/editor/uppercase-lowercase.svg",
-                                "path": [
-                                    "editor",
-                                    "UppercaseLowercaseOutlined"
-                                ],
-                                "isUploaded": false,
-                                "inlineSvg": true
-                            }
-                        },
-                        "label": "Headlines and commentary",
-                        "displayLabel": true,
-                        "useDataSource": {
-                            "dataSourceId": "dataSource_21-0",
-                            "mainDataSourceId": "dataSource_21-0",
-                            "rootDataSourceId": "dataSource_21",
-                            "fields": [
-                                "Headline",
-                                "Commentary"
-                            ]
-                        },
-                        "displayFields": [
-                            {
-                                "jimuName": "Headline",
-                                "name": "Headline",
-                                "type": "STRING",
-                                "esriType": "esriFieldTypeString",
-                                "alias": "Headline",
-                                "format": null
-                            }
-                        ],
-                        "searchFields": [
-                            {
-                                "jimuName": "Headline",
-                                "name": "Headline",
-                                "type": "STRING",
-                                "esriType": "esriFieldTypeString",
-                                "alias": "Headline",
-                                "format": null
-                            },
-                            {
-                                "jimuName": "Commentary",
-                                "name": "Commentary",
-                                "type": "STRING",
-                                "esriType": "esriFieldTypeString",
-                                "alias": "Commentary",
-                                "format": null
-                            }
-                        ],
-                        "hint": "",
-                        "searchServiceType": "FeatureService",
-                        "searchExact": false,
-                        "searchInCurrentMapExtent": false
-                    },
-                    {
-                        "configId": "config_2",
-                        "icon": {
-                            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 16 16\"><path fill=\"#000\" fill-rule=\"evenodd\" d=\"M1.333 0h4c.737 0 1.334.597 1.334 1.333v1.334h8C15.403 2.667 16 3.264 16 4v10.667c0 .736-.597 1.333-1.333 1.333H1.333A1.333 1.333 0 0 1 0 14.667V1.333C0 .597.597 0 1.333 0m0 7.333v7.334h13.334V7.333zm0-1.333h13.334V4H5.334V1.335h-4z\" clip-rule=\"evenodd\"></path></svg>",
-                            "properties": {
-                                "filename": "FolderOutlined",
-                                "color": "var(--ref-palette-neutral-1100)",
-                                "originalName": "outlined/application/folder.svg",
-                                "path": [
-                                    "application",
-                                    "FolderOutlined"
-                                ],
-                                "isUploaded": false,
-                                "inlineSvg": true
-                            }
-                        },
-                        "label": "Category",
-                        "displayLabel": true,
-                        "useDataSource": {
-                            "dataSourceId": "dataSource_21-0",
-                            "mainDataSourceId": "dataSource_21-0",
-                            "rootDataSourceId": "dataSource_21",
-                            "fields": [
-                                "Category",
-                                "Headline"
-                            ]
-                        },
-                        "displayFields": [
-                            {
-                                "jimuName": "Headline",
-                                "name": "Headline",
-                                "type": "STRING",
-                                "esriType": "esriFieldTypeString",
-                                "alias": "Headline",
-                                "format": null
-                            }
-                        ],
-                        "searchFields": [
-                            {
-                                "jimuName": "Category",
-                                "name": "Category",
-                                "type": "STRING",
-                                "esriType": "esriFieldTypeString",
-                                "alias": "Category",
-                                "format": null
-                            }
-                        ],
-                        "hint": "",
-                        "searchServiceType": "FeatureService",
-                        "searchExact": false,
-                        "searchInCurrentMapExtent": false
-                    }
-                ],
-                "dataSourceConfigWithMapCentric": null,
-                "isAutoSelectFirstResult": false,
-                "hint": "Search",
-                "allowSearchSourceSelection": true
-            },
-            "id": "widget_5415",
-            "outputDataSources": [],
-            "useUtilities": [],
-            "useDataSources": [
-                {
-                    "dataSourceId": "dataSource_20-0",
-                    "mainDataSourceId": "dataSource_20-0",
-                    "rootDataSourceId": "dataSource_20",
-                    "fields": [
-                        "GeoName"
-                    ]
-                },
-                {
-                    "dataSourceId": "dataSource_21-0",
-                    "mainDataSourceId": "dataSource_21-0",
-                    "rootDataSourceId": "dataSource_21",
-                    "fields": [
-                        "Headline",
-                        "Commentary",
-                        "Category"
-                    ]
-                }
-            ]
-        },
         "widget_5454": {
             "uri": "widgets/common/image/",
             "version": "1.17.0",
@@ -27182,7 +26888,12 @@
                 "functionConfig": {
                     "altText": "",
                     "toolTip": "",
-                    "linkParam": {},
+                    "linkParam": {
+                        "linkType": "WEB_ADDRESS",
+                        "openType": "_self",
+                        "value": "https://morpc.org/insights",
+                        "expression": null
+                    },
                     "scale": "Fit",
                     "imageParam": {
                         "url": "${appResourceUrl}/images/widget_5454/1744040583246.png",
@@ -27203,7 +26914,8 @@
                 },
                 "styleConfig": {}
             },
-            "id": "widget_5454"
+            "id": "widget_5454",
+            "useDataSources": []
         },
         "widget_5458": {
             "uri": "widgets/layout/row/",
@@ -27238,8 +26950,11 @@
                 },
                 "style": {
                     "padding": {
-                        "space": [
-                            10
+                        "number": [
+                            0,
+                            0,
+                            0,
+                            0
                         ],
                         "unit": "px"
                     },
@@ -28815,8 +28530,6 @@
                     "sourceLabel": "Catalog",
                     "url": "https://services1.arcgis.com/EjjnBtwS9ivTGI8x/arcgis/rest/services/morpc_insights_catalog_003/FeatureServer/0",
                     "layerId": "0",
-                    "portalUrl": "https://MORPC.maps.arcgis.com",
-                    "itemId": "b0a4a697d7454274bd0099f74570dc6a",
                     "dataViews": {
                         "dataView_1": {
                             "id": "dataView_1",
@@ -28928,7 +28641,56 @@
                                     "order": "DESC"
                                 }
                             ]
+                        },
+                        "no_selection": {
+                            "id": "no_selection",
+                            "label": "View for empty selection",
+                            "orderBy": [
+                                {
+                                    "jimuFieldName": "Priority",
+                                    "order": "DESC"
+                                }
+                            ],
+                            "where": {
+                                "logicalOperator": "AND",
+                                "parts": [
+                                    {
+                                        "type": "SINGLE",
+                                        "jimuFieldName": "GeoType",
+                                        "operator": "STRING_OPERATOR_IS",
+                                        "valueOptions": {
+                                            "isValid": true,
+                                            "sourceType": "USER_INPUT",
+                                            "inputEditor": "TEXT_BOX",
+                                            "value": [
+                                                {
+                                                    "value": "Region",
+                                                    "label": "Region"
+                                                }
+                                            ]
+                                        },
+                                        "displayType": "NONE",
+                                        "askForValueOptions": null,
+                                        "displayLabel": null,
+                                        "caseSensitive": false
+                                    }
+                                ],
+                                "sql": "GeoType = 'Region'",
+                                "displaySQL": "(GeoType = 'Region')"
+                            }
                         }
+                    },
+                    "portalUrl": "https://MORPC.maps.arcgis.com",
+                    "itemId": "b0a4a697d7454274bd0099f74570dc6a",
+                    "query": {
+                        "id": "default",
+                        "label": "Catalog",
+                        "orderBy": [
+                            {
+                                "jimuFieldName": "Priority",
+                                "order": "DESC"
+                            }
+                        ]
                     }
                 }
             },
@@ -30868,6 +30630,116 @@
                     ]
                 }
             ]
+        },
+        "messageConfig_160": {
+            "id": "messageConfig_160",
+            "widgetId": "widget_953",
+            "messageType": "DATA_RECORDS_SELECTION_CHANGE",
+            "actions": [
+                {
+                    "actionId": "select-data-record-action-1746459222835",
+                    "messageWidgetId": "widget_953",
+                    "actionName": "select data record action",
+                    "description": null,
+                    "config": {
+                        "messageUseDataSource": {
+                            "dataSourceId": "dataSource_20-0-dataView_2",
+                            "mainDataSourceId": "dataSource_20-0",
+                            "dataViewId": "dataView_2",
+                            "rootDataSourceId": "dataSource_20",
+                            "fields": [
+                                "GeoName"
+                            ]
+                        },
+                        "actionUseDataSource": {
+                            "dataSourceId": "dataSource_21-0",
+                            "mainDataSourceId": "dataSource_21-0",
+                            "rootDataSourceId": "dataSource_21",
+                            "fields": [
+                                "GeoName"
+                            ]
+                        },
+                        "sqlExprObj": null,
+                        "enabledDataRelationShip": true,
+                        "connectionType": "SET_CUSTOM_FIELDS"
+                    },
+                    "version": "1.17.0",
+                    "useDataSources": [
+                        {
+                            "dataSourceId": "dataSource_20-0-dataView_2",
+                            "mainDataSourceId": "dataSource_20-0",
+                            "dataViewId": "dataView_2",
+                            "rootDataSourceId": "dataSource_20",
+                            "fields": [
+                                "GeoName"
+                            ]
+                        },
+                        {
+                            "dataSourceId": "dataSource_21-0",
+                            "mainDataSourceId": "dataSource_21-0",
+                            "rootDataSourceId": "dataSource_21",
+                            "fields": [
+                                "GeoName"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "messageConfig_161": {
+            "id": "messageConfig_161",
+            "widgetId": "widget_4780",
+            "messageType": "DATA_RECORDS_SELECTION_CHANGE",
+            "actions": [
+                {
+                    "actionId": "select-data-record-action-1746460270382",
+                    "messageWidgetId": "widget_4780",
+                    "actionName": "select data record action",
+                    "description": null,
+                    "config": {
+                        "messageUseDataSource": {
+                            "dataSourceId": "dataSource_20-0-dataView_1",
+                            "mainDataSourceId": "dataSource_20-0",
+                            "dataViewId": "dataView_1",
+                            "rootDataSourceId": "dataSource_20",
+                            "fields": [
+                                "GeoName"
+                            ]
+                        },
+                        "actionUseDataSource": {
+                            "dataSourceId": "dataSource_21-0",
+                            "mainDataSourceId": "dataSource_21-0",
+                            "rootDataSourceId": "dataSource_21",
+                            "fields": [
+                                "GeoName"
+                            ]
+                        },
+                        "sqlExprObj": null,
+                        "enabledDataRelationShip": true,
+                        "connectionType": "SET_CUSTOM_FIELDS"
+                    },
+                    "version": "1.17.0",
+                    "useDataSources": [
+                        {
+                            "dataSourceId": "dataSource_20-0-dataView_1",
+                            "mainDataSourceId": "dataSource_20-0",
+                            "dataViewId": "dataView_1",
+                            "rootDataSourceId": "dataSource_20",
+                            "fields": [
+                                "GeoName"
+                            ]
+                        },
+                        {
+                            "dataSourceId": "dataSource_21-0",
+                            "mainDataSourceId": "dataSource_21-0",
+                            "rootDataSourceId": "dataSource_21",
+                            "fields": [
+                                "GeoName"
+                            ]
+                        }
+                    ]
+                }
+            ]
         }
     },
     "attributes": {
@@ -30900,7 +30772,7 @@
             "page_23": []
         }
     ],
-    "timestamp": 1744070617017,
+    "timestamp": 1746474259014,
     "customTheme": {
         "colors": {
             "light": "#ffffff",
@@ -30917,7 +30789,7 @@
             "SMALL": "layout_3080"
         },
         "height": {
-            "LARGE": "160px",
+            "LARGE": 162,
             "MEDIUM": "160px",
             "SMALL": 256
         },
@@ -30940,6 +30812,12 @@
                 "isEnable": true,
                 "params": {
                     "search_status": false
+                }
+            },
+            "widget_5415": {
+                "isEnable": true,
+                "params": {
+                    "search_status": true
                 }
             }
         }
@@ -30981,5 +30859,5 @@
             ]
         }
     },
-    "publishTimestamp": 1744070624285
+    "publishTimestamp": 1746474262455
 }
