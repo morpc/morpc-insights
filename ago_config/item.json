@@ -1,9 +1,10 @@
 {
     "id": "6386adc86d3b46b380187e49f0a617de",
     "owner": "aporr_MORPC",
+    "orgId": "EjjnBtwS9ivTGI8x",
     "created": 1737728108000,
     "isOrgItem": true,
-    "modified": 1746719361000,
+    "modified": 1750210570000,
     "guid": null,
     "name": null,
     "title": "MORPC Insights",
@@ -22,12 +23,12 @@
         "Web Page",
         "Web Site"
     ],
-    "description": null,
+    "description": "<font color='#050505' face='Arial, sans-serif, PingFang SC, Microsoft YaHei'><span style='font-size:16px;'>This Experience Builder app provides the MORPC Insights platform available at https://morpc.org/insights.  It is directly dependent on several hosted tables to populate the dynamic content and indirectly dependent on many more ArcGIS online items and items hosted elsewhere via links on the various tiles displayed by the platform. </span></font><div><font color='#050505' face='Arial, sans-serif, PingFang SC, Microsoft YaHei'><span style='font-size:16px;'><br /></span></font></div><div><font color='#050505' face='Arial, sans-serif, PingFang SC, Microsoft YaHei'><span style='font-size:16px;'>For more information, see </span></font><a href='https://github.com/morpc/morpc-insights' target='_blank' rel='nofollow ugc noopener noreferrer'>https://github.com/morpc/morpc-insights</a><span style='font-size:16px; color:rgb(5, 5, 5); font-family:Arial, sans-serif, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;;'>.</span></div>",
     "tags": [
         "morpcInsights",
         "test tag"
     ],
-    "snippet": null,
+    "snippet": "MORPC Insights platform, as implemented in Experience Builder",
     "thumbnail": "thumbnail/blob.png",
     "documentation": null,
     "extent": [],
@@ -42,7 +43,7 @@
     "url": "https://experience.arcgis.com/experience/6386adc86d3b46b380187e49f0a617de",
     "proxyFilter": null,
     "access": "public",
-    "size": 2056069,
+    "size": 2041252,
     "subInfo": 0,
     "appCategories": [],
     "industries": [],
@@ -52,17 +53,17 @@
     "screenshots": [],
     "listed": false,
     "ownerFolder": "bb989a51685146ecbcdca01c2679c9b6",
-    "protected": false,
+    "protected": true,
     "commentsEnabled": true,
     "numComments": 0,
     "numRatings": 0,
     "avgRating": 0,
-    "numViews": 2964,
+    "numViews": 3657,
     "itemControl": "admin",
-    "scoreCompleteness": 41,
+    "scoreCompleteness": 70,
     "groupDesignations": null,
     "apiToken1ExpirationDate": -1,
     "apiToken2ExpirationDate": -1,
     "contentOrigin": "self",
-    "lastViewed": 1746716400000
+    "lastViewed": 1750208400000
 }
