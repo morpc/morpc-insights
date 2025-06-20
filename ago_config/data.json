@@ -79,7 +79,8 @@
             "mode": "AUTO_SCROLL",
             "type": "NORMAL",
             "layout": {
-                "LARGE": "layout_3247"
+                "LARGE": "layout_3247",
+                "SMALL": "layout_3255"
             },
             "isDefault": false,
             "isVisible": true,
@@ -7837,33 +7838,33 @@
                         }
                     }
                 },
-                "1": {
-                    "type": "WIDGET",
-                    "widgetId": "widget_5624",
-                    "bbox": {
-                        "width": "100.00%",
-                        "height": 480
-                    },
-                    "setting": {
-                        "autoProps": {
-                            "height": "AUTO",
-                            "width": "CUSTOM"
-                        },
-                        "style": {
-                            "alignSelf": "center"
-                        }
-                    }
-                },
                 "2": {
                     "type": "WIDGET",
                     "widgetId": "widget_5644",
                     "bbox": {
                         "width": "1004px",
-                        "height": "315.00px"
+                        "height": "211px"
                     },
                     "setting": {
                         "autoProps": {
                             "height": "AUTO"
+                        }
+                    }
+                },
+                "3": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5643",
+                    "bbox": {
+                        "width": "70.00%",
+                        "height": "452px"
+                    },
+                    "setting": {
+                        "autoProps": {
+                            "width": "CUSTOM",
+                            "height": "AUTO"
+                        },
+                        "style": {
+                            "alignSelf": "center"
                         }
                     }
                 }
@@ -7873,8 +7874,11 @@
             "order": [
                 "0",
                 "2",
-                "1"
-            ]
+                "3"
+            ],
+            "setting": {
+                "justifyContent": "flex-start"
+            }
         },
         "layout_3250": {
             "content": {
@@ -7899,21 +7903,126 @@
                 "0"
             ]
         },
-        "layout_3251": {
+        "layout_3255": {
+            "type": "FLOW",
+            "content": {
+                "32": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5647",
+                    "bbox": {
+                        "left": "267px",
+                        "right": "567px",
+                        "top": "0px",
+                        "bottom": "600px",
+                        "width": "300px",
+                        "height": 620
+                    },
+                    "setting": {
+                        "heightMode": "auto"
+                    }
+                }
+            },
+            "order": [
+                "32"
+            ]
+        },
+        "layout_3256": {
             "content": {
                 "0": {
                     "type": "WIDGET",
-                    "widgetId": "widget_5643",
+                    "widgetId": "widget_5648",
                     "setting": {
+                        "heightMode": "fit",
                         "autoProps": {
-                            "height": "STRETCH"
+                            "height": "AUTO"
                         }
                     },
                     "bbox": {
-                        "left": 2,
-                        "width": 8,
-                        "height": "54px"
+                        "left": 0,
+                        "width": 12,
+                        "height": null
                     }
+                }
+            },
+            "type": "ROW",
+            "label": "Default",
+            "order": [
+                "0"
+            ]
+        },
+        "layout_3257": {
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5649",
+                    "bbox": {
+                        "width": "100.00%",
+                        "height": 168
+                    },
+                    "setting": {
+                        "autoProps": {
+                            "height": "AUTO",
+                            "width": "CUSTOM"
+                        }
+                    }
+                },
+                "2": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5644",
+                    "bbox": {
+                        "width": "1004px",
+                        "height": "211px"
+                    },
+                    "setting": {
+                        "autoProps": {
+                            "height": "AUTO"
+                        }
+                    }
+                },
+                "3": {
+                    "type": "WIDGET",
+                    "widgetId": "widget_5643",
+                    "bbox": {
+                        "width": "100.00%",
+                        "height": "452px"
+                    },
+                    "setting": {
+                        "autoProps": {
+                            "width": "CUSTOM",
+                            "height": "AUTO"
+                        },
+                        "style": {
+                            "alignSelf": "center"
+                        }
+                    }
+                }
+            },
+            "type": "COLUMN",
+            "label": "Default",
+            "order": [
+                "0",
+                "2",
+                "3"
+            ],
+            "setting": {
+                "justifyContent": "flex-start"
+            }
+        },
+        "layout_3258": {
+            "content": {
+                "0": {
+                    "type": "WIDGET",
+                    "setting": {
+                        "autoProps": {
+                            "height": "AUTO"
+                        }
+                    },
+                    "bbox": {
+                        "left": 0,
+                        "width": 12,
+                        "height": null
+                    },
+                    "widgetId": "widget_5623"
                 }
             },
             "type": "ROW",
@@ -33685,28 +33794,6 @@
             },
             "id": "widget_5623"
         },
-        "widget_5624": {
-            "uri": "widgets/layout/row/",
-            "version": "1.17.0",
-            "label": "About content row 2",
-            "config": {
-                "space": 10,
-                "style": {
-                    "padding": {
-                        "number": [
-                            10
-                        ],
-                        "unit": "px"
-                    }
-                }
-            },
-            "id": "widget_5624",
-            "layouts": {
-                "DEFAULT": {
-                    "LARGE": "layout_3251"
-                }
-            }
-        },
         "widget_5643": {
             "uri": "widgets/common/image/",
             "version": "1.17.0",
@@ -33769,7 +33856,8 @@
                                 "isFromRepeatedDataSourceContext": false
                             }
                         ]
-                    }
+                    },
+                    "imageFillMode": "FILL"
                 },
                 "styleConfig": {}
             },
@@ -33792,7 +33880,7 @@
             "version": "1.17.0",
             "label": "Text 830",
             "config": {
-                "text": "<p><strong>The data visualizations available through MORPC Insights are in SVG (scalable vector graphics) format.</strong> This allows them to be resized without any loss in quality. They can simply be copied and pasted into many applications, however <strong>care must be taken when inserting them in Microsoft Office documents</strong> (Word, PowerPoint, etc.). To insert the image, open the Microsoft Office application and use one of the following methods.</p><p><br></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong style=\"color: rgb(0, 119, 191);\">Preferred method:</strong> Right click on the image below and select \"Copy image address\" (or similar). In the Office application, activate the \"Insert\" ribbon, click the \"Pictures\" menu and select \"Insert picture from this device\". Paste the URL below into the file name field, then click \"Open\". When inserted this way the image can be resized without any loss in quality.</li></ol><p><br></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Alternative method:</strong> Right click on the image below and select \"Copy image\" (or similar). In the Office application, activate the \"Home\" ribbon, click the \"Paste\" dropdown menu and select the \"Picture\" option. When inserted this way the image will lose quality when it is resized.</li></ol><p><br></p><p><strong>You may also save the image to your device.</strong> Simply right-click on the image below and select \"Save image as\" (or similar).</p><p><br></p><p><strong>The visualizations for some tilesets are also available as Excel charts.</strong> To check whether the image below is available as an Excel chart, review the contents of the <a href=\"\" target=\"_blank\" data-uniqueid=\"557bac69_ab29_2ea6_2ad8_d0dbfb116ec6\" data-dsid=\"dataSource_21-0-selection\" data-link=\"%7B%22linkType%22%3A%22WEB_ADDRESS%22%2C%22openType%22%3A%22_blank%22%2C%22value%22%3A%22%22%2C%22expression%22%3A%7B%22name%22%3A%22%7BTechDetailsURL%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BTechDetailsURL%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22TechDetailsURL%22%2C%22isFromRepeatedDataSourceContext%22%3Afalse%7D%5D%7D%7D\">technical documentation</a>.</p>",
+                "text": "<p>The data visualizations available through MORPC Insights are in SVG (scalable vector graphics) format. To insert the image into any Microsoft Office application, use one of the following methods: </p><p><br></p><p><strong>Copy &amp; Paste (non-scalable):</strong> Right click or press and hold on the image below and select \"Copy image\" (or similar). In the Office application, click the \"Paste\" dropdown menu and select the \"Picture\" option. </p><p><br></p><p><strong>Insert (full resolution &amp; scalable):</strong> Right click or press and hold on the image below and select \"Copy image address\" (or similar). In the Office application, activate the \"Insert\" ribbon, click the \"Pictures\" menu and select \"Insert picture from this device\". Paste the URL below into the file name field, then click \"Open\".   </p><p><br></p><p>You may also save the image to your device. Simply right-click or press and hold on the image below and select \"Save image as\" (or similar). The visualizations for some tilesets are also available as<strong> Excel charts.</strong> Please check the <a href=\"\" target=\"_blank\" data-uniqueid=\"f7990856_4dde_5813_0ec3_1227230c82a6\" data-dsid=\"dataSource_21-0-selection\" data-link=\"%7B%22linkType%22%3A%22WEB_ADDRESS%22%2C%22openType%22%3A%22_blank%22%2C%22value%22%3A%22%22%2C%22expression%22%3A%7B%22name%22%3A%22%7BTechDetailsURL%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BTechDetailsURL%7D%22%2C%22dataSourceId%22%3A%22dataSource_21-0-selection%22%2C%22jimuFieldName%22%3A%22TechDetailsURL%22%2C%22isFromRepeatedDataSourceContext%22%3Afalse%7D%5D%7D%7D\">technical documentation</a>.</p>",
                 "style": {
                     "wrap": true
                 }
@@ -33809,6 +33897,74 @@
                     ]
                 }
             ]
+        },
+        "widget_5647": {
+            "uri": "widgets/layout/row/",
+            "version": "1.17.0",
+            "label": "About content 2",
+            "config": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "number": [
+                            10
+                        ],
+                        "unit": "px"
+                    }
+                }
+            },
+            "id": "widget_5647",
+            "layouts": {
+                "DEFAULT": {
+                    "SMALL": "layout_3256"
+                }
+            }
+        },
+        "widget_5648": {
+            "uri": "widgets/layout/column/",
+            "version": "1.17.0",
+            "label": "About main column 2",
+            "config": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "space": [
+                            10
+                        ],
+                        "unit": "px"
+                    },
+                    "justifyContent": "flex-start",
+                    "alignItems": "stretch"
+                }
+            },
+            "id": "widget_5648",
+            "layouts": {
+                "DEFAULT": {
+                    "SMALL": "layout_3257"
+                }
+            }
+        },
+        "widget_5649": {
+            "uri": "widgets/layout/row/",
+            "version": "1.17.0",
+            "label": "About headline row 2",
+            "config": {
+                "space": 10,
+                "style": {
+                    "padding": {
+                        "number": [
+                            10
+                        ],
+                        "unit": "px"
+                    }
+                }
+            },
+            "id": "widget_5649",
+            "layouts": {
+                "DEFAULT": {
+                    "SMALL": "layout_3258"
+                }
+            }
         }
     },
     "widgetsManifest": {},
@@ -36200,7 +36356,7 @@
             "page_29": []
         }
     ],
-    "timestamp": 1750210527062,
+    "timestamp": 1750447354108,
     "customTheme": {
         "colors": {
             "light": "#ffffff",
@@ -36302,5 +36458,5 @@
             ]
         }
     },
-    "publishTimestamp": 1750210572846
+    "publishTimestamp": 1750447512711
 }

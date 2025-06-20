@@ -4,7 +4,7 @@
     "orgId": "EjjnBtwS9ivTGI8x",
     "created": 1737728108000,
     "isOrgItem": true,
-    "modified": 1750210570000,
+    "modified": 1750447514000,
     "guid": null,
     "name": null,
     "title": "MORPC Insights",
@@ -43,7 +43,7 @@
     "url": "https://experience.arcgis.com/experience/6386adc86d3b46b380187e49f0a617de",
     "proxyFilter": null,
     "access": "public",
-    "size": 2041252,
+    "size": 2043196,
     "subInfo": 0,
     "appCategories": [],
     "industries": [],
@@ -58,12 +58,12 @@
     "numComments": 0,
     "numRatings": 0,
     "avgRating": 0,
-    "numViews": 3657,
+    "numViews": 3706,
     "itemControl": "admin",
     "scoreCompleteness": 70,
     "groupDesignations": null,
     "apiToken1ExpirationDate": -1,
     "apiToken2ExpirationDate": -1,
     "contentOrigin": "self",
-    "lastViewed": 1750208400000
+    "lastViewed": 1750446000000
 }
