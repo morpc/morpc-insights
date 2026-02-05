@@ -16,10 +16,12 @@ GEOIDFQ,sumlevel,GeoType,GeoName,sort
 0500000US39159,050,County,Union County,1
 1600000US3901154,160,Community,Alexandria,2
 1600000US3902680,160,Community,Ashville,2
+1600000US3903758,160,Community,Baltimore,2
 1600000US3903604,160,Community,Bellefontaine,2
 1600000US3903758,160,Community,Bexley,2
 1600000US3905116,160,Community,Buckeye Lake,2
 1600000US3905130,160,Community,Canal Winchester,2
+1600000US3913036,160,Community,Centerburg,2
 1600000US3906278,160,Community,Chillicothe,2
 1600000US3907188,160,Community,Circleville,2
 1600000US3908392,160,Community,Columbus,2
@@ -73,11 +75,13 @@ GEOIDFQ,sumlevel,GeoType,GeoName,sort
 0700000US390892569099999,070,Community,Etna Township (Licking),3
 0700000US390492828099999,070,Community,Franklin Township (Franklin),3
 0700000US390893141699999,070,Community,Granville Township (Licking),3
+0700000US390493302699999,070,Community,Hamilton Township (Franklin),3
 0700000US390493777299999,070,Community,Jackson Township (Franklin),3
 0700000US390493861299999,070,Community,Jefferson Township (Franklin),3
 0700000US391593904699999,070,Community,Jerome Township (Union),3
 0700000US390494641099999,070,Community,Madison Township (Franklin),3
 0700000US390495006499999,070,Community,Mifflin Township (Franklin),3
+0700000US390495734499999,070,Community,Norwich Township (Franklin),3
 0700000US390496184099999,070,Community,Perry Township (Franklin),3
 0700000US390496297499999,070,Community,Plain Township (Franklin),3
 0700000US390496457099999,070,Community,Prairie Township (Franklin),3

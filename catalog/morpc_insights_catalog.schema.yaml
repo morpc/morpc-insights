@@ -38,6 +38,7 @@ fields:
             - Sustainability
             - Transportation
             - Workforce
+            - Placeholder
   - name: Headline
     type: string
     description: A headline which provides a key insight about the data shown on the tile
