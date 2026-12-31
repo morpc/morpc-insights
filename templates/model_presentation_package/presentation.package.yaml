@@ -1,0 +1,44 @@
+name: insights-model-presentation-package
+title: MORPC Insights | Model Presentation Package
+description: 'The content described by this file is a model MORPC Insights Presentation Package 
+  as defined in the MORPC Insights Tileset Package Specification. Any artifacts contained
+  herein are intended for demonstration purposes and should not be used for other purposes.'
+contributors:
+  - title: MORPC Data Team
+    organization: Mid-Ohio Regional Planning Commission
+    email: dataandmaps@morpc.org
+version: 2026.12.31
+resources:
+  - name: commentary
+    type: table
+    title: MORPC Insights | Model Presentation Package | Example Commentary
+    description: This spreadsheet includes example headlines and commentary which describe
+      the data visualizations which are included in the MORPC Insights Model Presentation Package.
+      This content is intended to be used for demonstration purposes and should not be used for 
+      purposes other than that for which it was intended. Typically the value in the "DataProductURL" 
+      field would point to a featured data product (usually an interactive dashboard) that is unique 
+      to the tileset that the Presentation Package is associated with.  The Model Presentation Package
+      is not associated with a real tileset, therefore the URLs point to the featured data product for 
+      the insights-pop tileset (see https://github.com/morpc-insights/insights-pop).
+    path: commentary/commentary.xlsx
+    scheme: file
+    format: xlsx
+    mediatype: application/vnd.ms-excel
+    hash: 6ca3269c9b7ff1d9e02a6cb914de7593
+    bytes: 24107
+    schema: commentary/commentary.schema.yaml
+  - name: process-generatefigures
+    title: MORPC Insights | Model Presentation Package | Example thumbnail image generation script
+    description: This Jupyter notebook produces example thumbnail images for inclusion in the MORPC 
+      Insights Model Presentation Package from example data included in the Model Data Package.
+      This script is not a required component of a Presentation Package and is included only for
+      convenience for updating the example images in the future. This content is intended to be used 
+      for demonstration purposes and should not be used for purposes other than that for which it was 
+      intended.
+    path: misc/generate_figures.ipynb
+    scheme: file
+    format: ipynb
+    mediatype: text/plain
+_visualizationSpec: useProvided
+_visualizationSpecOverride: null
+_moreContextUrl: https://www.census.gov/data/tables/time-series/demo/popest/intercensal-2010-2020-cities.html

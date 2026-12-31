@@ -1,0 +1,131 @@
+name: insights-model-tileset-package
+title: MORPC Insights | Model Tileset Package
+description: 'The content described by this file is a model MORPC Insights Tileset Package 
+  as defined in the MORPC Insights Tileset Package Specification. Any artifacts contained
+  herein are intended for demonstration purposes and should not be used for other purposes.'
+contributors:
+  - title: MORPC Data Team
+    organization: Mid-Ohio Regional Planning Commission
+    email: dataandmaps@morpc.org
+version: 2026.12.31
+resources:
+  - name: readme
+    type: file
+    title: MORPC Insights | Model Tileset Package | README
+    description: This is an example README document as required by the MORPC Insights Tileset Package
+      Specification.  This content is intended to be used for demonstration purposes and should not be 
+      used for purposes other than that for which it was intended.
+    path: README.md
+  - name: maintainer
+    type: file
+    title: MORPC Insights | Model Tileset Package | Maintainer Guide
+    description: This is an example Maintainer Guide document as required by the MORPC Insights Tileset Package
+      Specification.  This content is intended to be used for demonstration purposes and should not be 
+      used for purposes other than that for which it was intended.
+    path: MAINTAINER.md
+  - name: output
+    type: file
+    title: Intercensal Population Estimates, 2024, MORPC 15-county region
+    description: This table contains intercensal population estimates for the years 2010
+      to 2019 for the MORPC 15-county region and the counties in that region, as published
+      by the U.S. Census Bureau in the year 2024. This dataset is intended to be used for 
+      demonstration purposes and should not be regarded as a standalone data product or used 
+      for purposes other than that for which it was intended.
+    path: output_data/pop_intercensal.csv
+    format: csv
+    mediatype: text/csv
+    hash: db269d5e3713020594e04ff90aa61407
+    bytes: 7861
+    schema: output_data/pop_intercensal.schema.yaml
+  - name: input_combinedpop
+    type: table
+    title: MORPC Collected Population Data
+    description: 'This dataset is a compendium of population counts, estimates, and
+      projections for geographies in the MORPC 15-County region that has been compiled
+      from various sources and converted to a standard form.  The input sources include:
+      Census Decennial Census, Census Intercensal Estimates, Census Population Estimates
+      Program, Census American Community Survey, Mid-Ohio Regional Planning Commission,
+      Ohio Department of Development, ESRI.'
+    profile: data-resource
+    path: input_data/morpc-pop-collect.csv
+    scheme: file
+    format: csv
+    mediatype: text/csv
+    hash: 8dae67621c47556ce5b6a0efb01e2111
+    bytes: 4895130
+    schema: input_data/morpc-pop-collect.schema.yaml
+  - name: input_geoslookup
+    type: table
+    title: Identifiers for geographies of interest to MORPC
+    description: 'This table provides the identifiers and metadata for a set of geographies
+      for the MORPC 15-county region derived from several sources. The geographies
+      themselves are available in an associated geopackage. For more information,
+      see the morpc-geos-collect workflow.  Identifiers are included for the following
+      geographies: JURIS, URBANAREA, PLACE, PLACE-COUNTY, COUNTY-MORPC, REGIONCORPO,
+      LIBRARYD, CBSA, UNSD, COUNTY, REGIONSWACO, COUNTY-TOWNSHIP-REMAINDER, REGIONONECBUS,
+      REGION7, REGION15, REGIONCEDS, JURIS-COUNTY, REGIONMPO-MORPC, REGION10, REGIONTDM-MORPC,
+      JURIS-COUNTY-MORPC, COUNTY-COUSUB, JURIS-MORPC'
+    profile: data-resource
+    path: https://github.com/morpc/morpc-geos-collect/releases/download/v2026.10.9/morpc-geos-lookup.csv
+    scheme: https
+    format: csv
+    mediatype: text/csv
+    hash: db9e337cac2d5c0ec9d2aedde86e27b1
+    bytes: 288380
+    schema: input_data/morpc-geos-lookup.schema.yaml
+    _cache: input_data/morpc-geos-lookup.csv
+  - name: process
+    type: file
+    title: MORPC Insights | Model Tileset Package | Example process description
+    description: This Jupyter notebook is intended to serve as an example of a process description, 
+      which is a required component of a MORPC Insights Data Package and a MORPC Insights Tileset Package. 
+    path: pop_intercensal.ipynb
+    scheme: file
+    format: ipynb
+    mediatype: text/plain
+  - name: process_htmlexport
+    type: file
+    title: MORPC Insights | Model Tileset Package | Example process description (HTML export)
+    description: This is an HTML export of the Jupyter notebook pop_intercensal.ipynb. The Jupyter notebook  
+      is intended to serve as an example of a process description, which is a required component of a MORPC 
+      Insights Data Package and a MORPC Insights Tileset Package. The HTML export is intended to allow the 
+      example process description to be reviewed by readers who do not have access to Jupyter.  
+    path: pop_intercensal.html
+    scheme: file
+    format: html
+    mediatype: text/html
+  - name: catalog
+    type: table
+    title: MORPC Insights | Model Tileset Package | Example catalog
+    description: This spreadsheet is an example of the catalog which is a required component of a
+      MORPC Insights Tileset Package as defined in the MORPC Insights Tileset Package Specification.
+      This content is intended to be used for demonstration purposes and should not be used for 
+      purposes other than that for which it was intended. Typically the value in the "DataProductURL" 
+      field would point to a featured data product (usually an interactive dashboard) that is unique 
+      to the tileset that the Presentation Package is associated with.  The Model Tileset Package
+      is not associated with a real tileset, therefore the URLs point to the featured data product for 
+      the insights-pop tileset (see https://github.com/morpc-insights/insights-pop).
+    path: catalog.xlsx
+    scheme: file
+    format: xlsx
+    mediatype: application/vnd.ms-excel
+    encoding: utf-8
+    hash: b9d9aa0a6fe53e4b6852172e04e35024
+    bytes: 14242
+    schema: catalog.schema.yaml
+  - name: process-generatefigures
+    title: MORPC Insights | Model Tileset Package | Example thumbnail image generation script
+    description: This Jupyter notebook produces example thumbnail images for inclusion in the MORPC 
+      Insights Model Tileset Package from example data included in the Tileset Package.
+      This script is not a required component of a Tileset Package (although it is a good example of
+      an optional process description) and is included only for convenience for updating the example 
+      images in the future. This content is intended to be used for demonstration purposes and should 
+      not be used for purposes other than that for which it was intended.
+    path: misc/generate_figures.ipynb
+    scheme: file
+    format: ipynb
+    mediatype: text/plain    
+_vintage: '2026'
+_updateInterval: after each census
+_techDetailsUrl: https://github.com/morpc/morpc-insights/tree/main/templates/model_tileset_package
+_moreContextUrl: https://morpc.github.io/morpc-county-controls/deliverables/MORPC%20Population%20Projections%20White%20Paper.pdf

@@ -1,0 +1,35 @@
+fields:
+  - name: GeoType
+    type: string
+    description: A label that describes the geographic scale of the data shown on the tile and allows for filtering of the tiles by geographic scale
+    format: default
+    constraints:
+        enum:
+            - Region
+            - County
+            - Community
+  - name: GeoName
+    type: string
+    description: A label that describes the specific geographic area that the data on the tile represents and allows for filtering of the tiles by specific geography.  Name is unique for a given geography  type but is not unique globally.
+    format: default
+  - name: Headline
+    type: string
+    description: A headline which provides a key insight about the data shown on the tile
+    format: default
+  - name: Commentary
+    type: string
+    description: Further elaboration on the insight described in the headline
+    format: default
+  - name: ThumbnailURL
+    type: string
+    description: If the _visualizationSpec property in the Presentation Package descriptor is set to "useProvided", this must be the path to of one of the thumbnail images included in the presentation package. This may be a remote URL (typically via HTTPS) or a local filesystem path specified relative to the root of the Presentation Package. If a visualizationSpec object is used, set the values in this field to null.
+  - name: DataProductURL
+    type: string
+    description: Link to the data product from which the tile content was extracted
+    format: uri
+missingValues:
+  - ''
+primaryKey:
+  - GeoType
+  - GeoName
+  

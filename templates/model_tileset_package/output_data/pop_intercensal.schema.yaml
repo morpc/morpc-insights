@@ -1,0 +1,22 @@
+fields:
+  - name: GEOIDFQ
+    type: string
+    description: 'Unique identifier for the geography as issued by the U.S. Census Bureau.'
+  - name: GeoType
+    type: string
+    description: 'Type of geography (Region or County)'
+  - name: GeoName
+    type: string
+    description: 'Name of the geography.'    
+  - name: Year
+    type: integer
+    description: 'The year for which the population applies (as of July 1 of the indicated year)'
+  - name: Population
+    type: integer
+    description: 'The population for the indicated geography as of July 1 of the indicated year'
+missingValues:
+  - ''
+primaryKey:
+  - GEOIDFQ
+  - Year
+  

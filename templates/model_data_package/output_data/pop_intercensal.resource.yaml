@@ -1,0 +1,14 @@
+name: pop_intercensal
+type: file
+title: Intercensal Population Estimates, 2024, MORPC 15-county region
+description: This table contains intercensal population estimates for the years 2010
+  to 2019 for the MORPC 15-county region and the counties in that region, as published
+  by the U.S. Census Bureau in the year 2024. This dataset is intended to be used
+  for demonstration purposes and should not be regarded as a standalone data product
+  or used for purposes other than that for which it was intended.
+path: pop_intercensal.csv
+format: csv
+mediatype: text/csv
+hash: db269d5e3713020594e04ff90aa61407
+bytes: 7861
+schema: pop_intercensal.schema.yaml
